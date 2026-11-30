@@ -25,7 +25,33 @@ Related Entries
 
 # 1. The Problems of Personal Identity
 
-There is no single problem of personal identity, but rather a wide range of questions that are at best loosely connected. Here are the most familiar:
+- Characterization
+- Personhood
+- Persistence
+- Evidence
+- Population
+- Personal Ontology
+- Survival
+
+There is no single problem of personal identity, but rather a wide range of questions that are at best loosely connected. 
+
+The 'problem' of personal identity cannot be located to a single concern. Rather there are a host of loosely connected questions that comprise what we call the problem of identity.
+
+Here we will discuss some of the most familiar before showing examples of debates in which they were raised.
+
+There are first two ways to approach the question, we might ask: Who am I? But there are two kinds of people who ask such questions. Philosophers and everyone else. Now to be sure, anyone who might ask a question like this are acting 'philosophically', so I don't mean the pejorative sense of 'non-philosopher', but as a way to highlight those people who don't seem to mind asking questions many others could do without. But when one is 'doing' philosophy and asks 'who am I?', this is usually a question about properties and traits that a person feels belongs to them. If I think that I am especially studious, then I might think that my bookish predilections are a defining feature that I possess. Therefore studiousness is a defining feature of my personality. These features make me who I am. But the problem arises when we see quite rightly that these features of my personality are not stable but that they change over time. For instance, I might characterize myself as 'an American', but then change my citizenship if I become too liberal in the exercise of my first amendment rights.
+
+The following consists of various ways of exploring the question about what makes us us.
+
+The problem of characterization consists of questions about which traits and properties define us as a person.
+
+The problem of personhood follows by asking the difference between a person and non-person. For instance, it asks "what would it take for an LLM to become a person?" We've seen similar questions with the 'citizen's united' supreme court ruling. 
+
+In 2002, the United States Supreme Court overruled a prohibition on corporations to financially support or subvert political candidates without raising specific funds through corporate sponsored action committees created for that purpose (Micheletti 2025). The court argued that the McCain-Feingold Act was unconstitutional suggesting that even for-profit corporations have a first amendment right to influence political elections. In other words, corporations had the same rights as persons. This leads to the question as to whether or not corporations are persons.
+
+One way to ask this question is to ask whether possessing a first amendment right makes someone a person. It is not the point of this current discussion to answer this question, only to point out implications leading to it.
+
+
 
 Who am I? Outside of philosophy, ‘personal identity’ usually refers to certain properties to which a person feels a special sense of attachment or ownership. Someone’s personal identity in this sense consists of those features she takes to “define her as a person” or “make her the person she is”. (The precise meaning of these phrases is hard to pin down.) It may be, for instance, that being a philosopher and loving music belong to my identity, whereas being a man and living in Yorkshire do not. Someone else could have the same four properties but feel differently towards them, so that being a man and living in Yorkshire belong to his identity but not being a philosopher or loving music. It might also be possible for a property to belong to someone’s identity without her actually having it: if I become convinced that I am Napoleon, being an emperor could be one of the properties central to the way I define myself, and thus an element of my identity, even though my belief is false. One’s personal identity in this sense is contingent and changeable: different properties could have belonged to to the way one defines oneself as a person, and what properties these are can change over time. It contrasts with ethnic or national identity, which consists roughly of the ethnic group or nation one takes oneself to belong to and the importance one attaches to this. (Ludwig 1997 is a typical discussion of this topic.)
 
