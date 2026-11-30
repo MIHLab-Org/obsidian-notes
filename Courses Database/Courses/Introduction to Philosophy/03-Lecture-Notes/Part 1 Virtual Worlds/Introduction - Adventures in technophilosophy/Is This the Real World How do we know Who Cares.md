@@ -72,11 +72,11 @@ Should we prefer life inside or outside the cave?
 
 ## Chalmers’s Three Theses
 
-| Thesis | Statement |
-| --- | --- |
-| **1. Metaphysics** | Virtual worlds are real. Virtual objects really exist. |
-| **2. Epistemology** | I don’t know whether we’re in a virtual world or not. |
-| **3. Value** | Can you lead a good life in a virtual world? (Chalmers: yes.) |
+| Thesis              | Statement                                                     |
+| ------------------- | ------------------------------------------------------------- |
+| **1. Metaphysics**  | Virtual worlds are real. Virtual objects really exist.        |
+| **2. Epistemology** | I don’t know whether we’re in a virtual world or not.         |
+| **3. Value**        | Can you lead a good life in a virtual world? (Chalmers: yes.) |
 
 ---
 
@@ -255,9 +255,9 @@ Judith Thompson’s Violinist Example
 	1. Anti-choice argument
 		1. All innocent 
 
-[[Skepticism and the Problem of the External World (TTH)]] 
+[[Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 2 Knowledge/Ch 03 Do we know things/Skepticism and the Problem of the External World (TTH)]] 
 
-[[Is This the Real World How do we know Who Cares]] 
+[[Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Introduction - Adventures in technophilosophy/Is This the Real World How do we know Who Cares]] 
 
 Let’s focus a bit on Zhungzhi’s butterfly dream. Unlike Plato, Zhuangzhi doesn’t ask the value of knowing that he had a dream and is not awake. 
 
