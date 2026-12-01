@@ -13,12 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+                "file": "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne/Personal Identity and Swineburne.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Slow Existential Death"
+              "title": "Personal Identity and Swineburne"
+            }
+          }
+        ]
+      },
+      {
+        "id": "97d7ad3a81547248",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3c99a0c1a0e07d90",
+            "type": "leaf",
+            "state": {
+              "type": "reveal-preview-view",
+              "state": {},
+              "icon": "slides",
+              "title": "Preview: Personal Identity and Swineburne.md"
             }
           }
         ]
@@ -55,7 +71,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Kwame-Ethics",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -83,7 +99,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 363.0595932006836
   },
   "right": {
     "id": "a7ad040221c8180c",
@@ -118,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dp4morpsy/Roman Altshuler.md",
+                "file": "In Progress Papers/RealityCraft/RealityCraft.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
+                "file": "Scope and Purpose.md/Scope and Purpose.qmd.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -195,27 +211,14 @@
       }
     ],
     "direction": "horizontal",
-    "width": 520.6937255859375
+    "width": 344.3148193359375
   },
   "left-ribbon": {
     "hiddenItems": {
-      "homepage:Open homepage": false,
-      "mermaid-flow:Mermaid Flow Editor": false,
+      "yarn-spinner-editor:Open Yarn node graph": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "obsidian-importer:Import notes": false,
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "qmd-as-md-obsidian:Toggle Quarto preview": false,
-      "qmd-as-md-obsidian:Render Quarto to PDF": false,
-      "slides-extended:Show slide preview": false,
-      "obsidian-git:Open Git source control": false,
       "publish:Publish changes...": false,
       "tasknotes:Open mini calendar view": false,
       "tasknotes:Open calendar view": false,
@@ -227,58 +230,71 @@
       "tasknotes:Create new task": false,
       "pdf-highlight-notes:Import PDF files": false,
       "pdf-highlight-notes:Highlight selection in PDF": false,
-      "yarn-spinner-editor:Open Yarn node graph": false
+      "qmd-as-md-obsidian:Toggle Quarto preview": false,
+      "qmd-as-md-obsidian:Render Quarto to PDF": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "slides-extended:Show slide preview": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-importer:Import notes": false,
+      "mermaid-flow:Mermaid Flow Editor": false,
+      "homepage:Open homepage": false
     }
   },
-  "active": "7107a8cf71bb03b9",
+  "active": "3c99a0c1a0e07d90",
   "lastOpenFiles": [
-    "Notes/Value Theory/Value theory/Love/Helm/Helm-Love.md",
-    "Notes/Value Theory/Value theory/Love/Helm",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience/L.A. Paul.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/04-Slides/Personal Identity/Personal Identity.md",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/04-Slides/Personal Identity/Personal-identity.yarn.md",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities Searching for moral  autonomy.md",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities (course).md",
-    "Home.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne/Personal Identity and Swineburne.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/The-Self/Gallagher-Self.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Identity.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity/Schectman-Psychological Identity.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-Narrative/Schechtman-Narrative.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity",
     "Notes/Metaphysics and Epistemology/Metaphysics/Personal-Identity-Notes/Personal Identity.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/personal-identity.yarn",
-    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
-    "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-tth.pdf",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-mw.pdf",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/PHIL101B_Syllabus_Compact.md.pdf",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/The-Self/Gallagher-Self.md",
+    "Claude outputs/reorg-intro.sh",
+    "Claude outputs/reorg-intro-1.sh",
+    "Claude outputs",
+    "In Progress Papers/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience",
+    "In Progress Papers/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities/Social Identity and.md",
+    "Home.md",
     "Courses Database/Meta/Assignment Rubrics/First Level.md",
-    "Courses Database/Courses/Introduction to Philosophy/06-Rubrics/Course site 2026_intro/rubric.md",
-    "Courses Database/Courses/Introduction to Philosophy/06-Rubrics/Course Rubric.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Ch 01 Is this the real life/Week 1 — Is This the Real World.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity/Characterization.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity",
-    "In Progress Papers/Rational Choice Theory/Cognitive_Homelessness_FPA_footnotes_advisor-comments.docx",
-    "In Progress Papers/Rational Choice Theory/Cognitive_Homelessness_FPA_advisor-comments.docx",
     "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Week 1 - The problems of personal identity.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week15 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2026_intro/week05 summary.md",
-    "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Course Outline/Part 3 REALITY (Metaphysics).md",
-    "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Course Outline/Part 2 KNOWLEDGE (Epistemology).md",
+    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+    "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Class Discussion Notes/Class Discussion Notes.base",
+    "In Progress Papers/Rational Choice Theory/~$gnitive_Homelessness_FPA_footnotes_advisor-comments.docx",
+    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
     "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Spring 2027 — 16-week plan.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Romans 77-The law and the emotion/Untitled.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Romans 77-The law and the emotion/Romans 77-The law and the emotion.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Why.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Why It’s Okay to be a Gamer.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Testing Mechanics in 4.8.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Learning important lessons about life.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Forgive, forget, but trust.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Christian Existentialism and the Slow Death of a Spaceman Respawning into.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/Bruised Soul Indy Works of Art Inside Virtual Environments.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/_Not course/ASA Friday.md",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/whiteboard.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/sponge.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-yellow.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-white.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-red.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-purple.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-orange.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-green.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-blue.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/boardmarker-yellow.png",
     "Untitled.canvas",
-    "In Progress Papers/RealityCraft/Pasted image 20261109093323.png",
-    "In Progress Papers/RealityCraft/Pasted image 20261109093250.png",
-    "Screenshot 2026-11-08 214309.png",
-    "Pasted image 20261109093323.png",
-    "Pasted image 20261109093250.png",
-    "Pasted image 20261102101712.png",
-    "Pasted image 20261102101643.png",
-    "Files/Official Teaching Portfolio/Print/Summer-2026-Stetson-Evals.png",
-    "Files/Official Teaching Portfolio/Print/Spring-2024-SLU-Evals.png",
-    "Files/Official Teaching Portfolio/Print/Fall-Spring-25-26-Stetson-Evals.png",
     "Scope and Purpose/Scope and Purpose.canvas",
     "Wandering in Darkness.canvas"
   ]
