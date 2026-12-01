@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Kwame-Ethics",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 363.0595932006836
   },
   "right": {
     "id": "a7ad040221c8180c",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dp4morpsy/Roman Altshuler.md",
+                "file": "In Progress Papers/RealityCraft/RealityCraft.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
+                "file": "Scope and Purpose.md/Scope and Purpose.qmd.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -195,27 +195,14 @@
       }
     ],
     "direction": "horizontal",
-    "width": 520.6937255859375
+    "width": 344.3148193359375
   },
   "left-ribbon": {
     "hiddenItems": {
-      "homepage:Open homepage": false,
-      "mermaid-flow:Mermaid Flow Editor": false,
+      "yarn-spinner-editor:Open Yarn node graph": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "obsidian-importer:Import notes": false,
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "qmd-as-md-obsidian:Toggle Quarto preview": false,
-      "qmd-as-md-obsidian:Render Quarto to PDF": false,
-      "slides-extended:Show slide preview": false,
-      "obsidian-git:Open Git source control": false,
       "publish:Publish changes...": false,
       "tasknotes:Open mini calendar view": false,
       "tasknotes:Open calendar view": false,
@@ -227,7 +214,20 @@
       "tasknotes:Create new task": false,
       "pdf-highlight-notes:Import PDF files": false,
       "pdf-highlight-notes:Highlight selection in PDF": false,
-      "yarn-spinner-editor:Open Yarn node graph": false
+      "qmd-as-md-obsidian:Toggle Quarto preview": false,
+      "qmd-as-md-obsidian:Render Quarto to PDF": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "slides-extended:Show slide preview": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-importer:Import notes": false,
+      "mermaid-flow:Mermaid Flow Editor": false,
+      "homepage:Open homepage": false
     }
   },
   "active": "7107a8cf71bb03b9",
@@ -254,31 +254,20 @@
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity/Characterization.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity",
-    "In Progress Papers/Rational Choice Theory/Cognitive_Homelessness_FPA_footnotes_advisor-comments.docx",
-    "In Progress Papers/Rational Choice Theory/Cognitive_Homelessness_FPA_advisor-comments.docx",
     "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Week 1 - The problems of personal identity.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week15 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2026_intro/week05 summary.md",
-    "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Course Outline/Part 3 REALITY (Metaphysics).md",
-    "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Course Outline/Part 2 KNOWLEDGE (Epistemology).md",
+    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+    "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Class Discussion Notes/Class Discussion Notes.base",
+    "In Progress Papers/Rational Choice Theory/~$gnitive_Homelessness_FPA_footnotes_advisor-comments.docx",
+    "In Progress Papers/Rational Choice Theory/Cognitive_Homelessness_FPA_footnotes_advisor-comments.docx",
+    "In Progress Papers/Rational Choice Theory/~$gnitive_Homelessness_FPA_advisor-comments.docx",
+    "In Progress Papers/Rational Choice Theory/Cognitive_Homelessness_FPA_advisor-comments.docx",
+    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
     "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Spring 2027 — 16-week plan.md",
     "Courses Database/Courses/Introduction to Philosophy/Introduction to Philosophy.md",
     "Courses Database/Courses Database.base",
     "Courses Database/Courses/Introduction to Philosophy/_archive/Course site 2026_intro/index.sync-conflict-20260126-071840-5XEJBLX.md",
     "Home/Home Projects.base",
     "Untitled.canvas",
-    "In Progress Papers/RealityCraft/Pasted image 20261109093323.png",
-    "In Progress Papers/RealityCraft/Pasted image 20261109093250.png",
-    "Screenshot 2026-11-08 214309.png",
-    "Pasted image 20261109093323.png",
-    "Pasted image 20261109093250.png",
-    "Pasted image 20261102101712.png",
-    "Pasted image 20261102101643.png",
-    "Files/Official Teaching Portfolio/Print/Summer-2026-Stetson-Evals.png",
-    "Files/Official Teaching Portfolio/Print/Spring-2024-SLU-Evals.png",
-    "Files/Official Teaching Portfolio/Print/Fall-Spring-25-26-Stetson-Evals.png",
     "Scope and Purpose/Scope and Purpose.canvas",
     "Wandering in Darkness.canvas"
   ]
