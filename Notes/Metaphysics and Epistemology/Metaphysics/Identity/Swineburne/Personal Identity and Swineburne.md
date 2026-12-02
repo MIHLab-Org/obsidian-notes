@@ -1,6 +1,22 @@
 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/KRMMCB_QHlA?si=wOJhYuybE3NGMTiI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+---
+
+# The Problems of Personal Identity
+
+Who or What am I?
+
+|                  |                   |
+| ---------------- | ----------------- |
+| Characterization | Personhood        |
+| Persistence      | Evidence          |
+| Population       | Personal Ontology |
+| Survival         |                   |
+
+
 note:
 
 There were a group of philosophers around the fifth century B.C.E who we generally refer to now as the 'Atomists'. 
@@ -43,13 +59,34 @@ But notice that this raises other problems as well. Consider the death of our ch
 
 ---
 
-Who am I?
+## The Persistence Question
+
+Who am I? and What am I?
+
+- What does it mean to say "a past or future being is me"?
+- What is required for someone to remain the same person?
+
+> If Baffles were to change in certain ways—if she lost much of her memory, say, or changed dramatically in character, or became severely disabled—we might ask whether she would still be the person she was before, or instead become a different person. (Olson 2024)
+
+- What does it mean for the same person to exist at two different times?
+
+note:
+
+* Persistence knowable *a priori*
+	* This would imply that we can answer it simply by reflecting on our linguistic knowledge—on what we mean by the word ‘person’, for example. The answer would be knowable a priori. It would also imply that all people must have the same persistence conditions—that the answer to the question is the same no matter what sort of people we considered.
+* Assuming Numerical Identity
+	* If Baffles were to change in certain ways—if she lost much of her memory, say, or changed dramatically in character, or became severely disabled—we might ask whether she would still be the person she was before, or instead become a different person.
+	* This is not a question about persistence—about numerical identity over time. To ask whether Baffles is the same person that she was before, or to say that she is a different person from the one she used to be, presupposes that she herself existed at the earlier time.
+- Memory Criterion
+	- That is, a past or future person is you just if you (who are now a person) can now remember an experience she had then, or she can then remember an experience you’re having now.
+	- The memory criterion may seem to imply that if you were to lapse into an irreversible vegetative state, you would cease to exist (or perhaps pass to the next world): the resulting being could not be you because it would not remember anything.
+---
+
+- What are the necessary and sufficient conditions for saying that person at $t_{1}$  is the same person (or any other object) as person at $t_{2}$?
 
 ---
 
-What are the necessary and sufficient conditions for saying that person at $t_{1}$  is the same person as person at $t_{2}$.
-
----
+> What is necessary and sufficient for a past or future being to be someone existing now.
 
 Two questions:
 
@@ -59,6 +96,7 @@ Adolescent vs amnesia victim
 - Self-Knowledge: questioner presumably knows her history but is asking  which of the beliefs, values, and desires that she seems to have are truly her own, expressive of who she is
 
 ---
+## Accounts of Persistence
 
 Two Answers:
 
@@ -104,3 +142,4 @@ But there is a problem with it
 4. X $\neq$ $\neg Y$ 
 
 ---
+
