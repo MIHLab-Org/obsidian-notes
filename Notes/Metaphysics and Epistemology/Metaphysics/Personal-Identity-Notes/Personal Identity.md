@@ -1,3 +1,11 @@
+---
+type: source-note
+topic: personal-identity
+area: metaphysics,epistemology
+questions:
+  - what-are-persons
+  - knowing-persons
+---
 # Problems
 ## Characterization
 

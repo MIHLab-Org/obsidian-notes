@@ -35,6 +35,7 @@ Course record: [[Social Identities Searching for moral  autonomy]]
 ## Related notes elsewhere in the vault (linked, not moved)
 - Paper: [[In Progress Papers/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities|Social Identities (paper)]] · [[Social Identity and]]
 - Dissertation chapter: `In Progress Papers/Dissertation/08-social-identity.qmd`
+- Hub (notes sorted by question): [[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Personal Identity hub|Personal Identity hub]]
 - Topic notes: [[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Identity|Identity]] · [[Notes/Metaphysics and Epistemology/Metaphysics/Personal-Identity-Notes/Personal Identity|Personal Identity (notes)]] · [[Parfit-Reasons-Persons]] · [[Schechtman-Narrative]] · [[Gallagher-Self]] · [[Altshuler-Agency]] · [[Kwame-Ethics]] · [[Peterson-Imago-Dei]] · [[Plantinga-God-Minds]]
 
 ## Everything in this course folder

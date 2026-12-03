@@ -1,3 +1,16 @@
+---
+type: source-note
+topic:
+  - personal-identity
+thinkers:
+  - Richard Swinburne
+area:
+  - metaphysics
+  - epistemology
+questions:
+  - what-are-persons
+  - knowing-persons
+---
 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/KRMMCB_QHlA?si=wOJhYuybE3NGMTiI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

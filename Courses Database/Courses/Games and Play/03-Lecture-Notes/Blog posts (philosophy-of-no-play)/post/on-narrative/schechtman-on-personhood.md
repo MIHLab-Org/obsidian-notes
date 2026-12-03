@@ -6,10 +6,17 @@ cascade:
   type: docs
 sidebar:
   open: true
-cascade:
-  type: docs
 bibFile: bib.json
 weight: 2
+type: lecture-note
+topic:
+  - personal-identity
+course:
+  - Games and Play
+sources:
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity/Schectman-Psychological Identity]]"
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-Narrative/Schechtman-Narrative]]"
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Parfit-Reasons-Persons/Parfit-Reasons-Persons]]"
 ---
 
 There are two questions which an early Marya Schechtman asks regarding identity and personhood.

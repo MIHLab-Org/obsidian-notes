@@ -1,6 +1,16 @@
 ---
 title: God and Other Minds
 author: Alvin Plantinga
+type: source-note
+topic:
+  - personal-identity
+thinkers:
+  - Alvin Plantinga
+area:
+  - epistemology
+  - philosophy-of-religion
+questions:
+  - knowing-persons
 ---
 Plantinga, Alvin. 1990. _God and Other Minds: A Study of the Rational Justification of Belief in God_. Cornell Paperbacks. Cornell Univ. Press.
 

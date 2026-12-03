@@ -1,3 +1,16 @@
+---
+type: slides
+topic:
+  - personal-identity
+course:
+  - Social Identities
+sources:
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Personal-Identity-Notes/Personal Identity]]"
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity/Characterization]]"
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Parfit-Reasons-Persons/Parfit-Reasons-Persons]]"
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-Narrative/Schechtman-Narrative]]"
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne/Personal Identity and Swineburne]]"
+---
 Personal Identity
 
 First published Tue Aug 20, 2002; substantive revision Thu Jul 9, 2015

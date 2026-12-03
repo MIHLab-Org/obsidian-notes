@@ -1,3 +1,16 @@
+---
+type: source-note
+topic:
+  - personal-identity
+thinkers:
+  - L. A. Paul
+area:
+  - epistemology
+  - value
+questions:
+  - knowing-persons
+  - values-make-us
+---
 There are "conscious animals whose experiences are very unlike our own."
 
 For instance, we might know that a bat uses echolocation to navigate its environment, but can we ever know what it is like to be a bat that uses echolocation to navigate its environment? Paul argues that we cannot know what it is like. 

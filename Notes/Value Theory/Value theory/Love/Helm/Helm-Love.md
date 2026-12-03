@@ -1,3 +1,14 @@
+---
+type: source-note
+topic:
+  - personal-identity
+thinkers:
+  - Bennett Helm
+area:
+  - value
+questions:
+  - values-make-us
+---
 Helm, Bennett. 2021. “Love.” In _The Stanford Encyclopedia of Philosophy_, Fall 2021, edited by Edward N. Zalta. Metaphysics Research Lab, Stanford University. [https://plato.stanford.edu/archives/fall2021/entries/love/](https://plato.stanford.edu/archives/fall2021/entries/love/).
 
 1. I love chocolate (or skiing).
