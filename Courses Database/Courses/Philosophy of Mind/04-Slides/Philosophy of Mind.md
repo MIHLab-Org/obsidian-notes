@@ -1,3 +1,12 @@
+---
+type: slides
+topic:
+  - personal-identity
+course:
+  - Philosophy of Mind
+sources:
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne/Personal Identity and Swineburne]]"
+---
 Fall 2026
 
 #planningformistakes 

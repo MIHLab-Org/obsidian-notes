@@ -13,28 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience/L.A. Paul.md",
+                "file": "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity/Schectman-Psychological Identity.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Personal Identity and Swineburne"
-            }
-          }
-        ]
-      },
-      {
-        "id": "d93188ab81457981",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "719ad59fc428fd82",
-            "type": "leaf",
-            "state": {
-              "type": "reveal-preview-view",
-              "state": {},
-              "icon": "slides",
-              "title": "Preview: Personal Identity and Swineburne.md"
+              "title": "Schectman-Psychological Identity"
             }
           }
         ]
@@ -246,39 +230,53 @@
       "homepage:Open homepage": false
     }
   },
-  "active": "719ad59fc428fd82",
+  "active": "7107a8cf71bb03b9",
   "lastOpenFiles": [
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/The-Self/Gallagher-Self.md",
+    "Home.md",
+    "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
+    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Personal Identity hub.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Personal Identity hub.base",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Personal-Identity-Notes/Personal Identity.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Grounding and the Existence of God/Grounding and the Existence of God.md",
+    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities (course).md",
+    "Home/Projects/Identity course notes.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne/Personal Identity and Swineburne.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-Narrative/Schechtman-Narrative.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Parfit-Reasons-Persons/Parfit-Reasons-Persons.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity/Characterization.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Identity.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Personal-Identity-Notes/Personal Identity.md",
-    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
-    "Notes/Value Theory/Value theory/Love/Helm/Helm-Love.md",
-    "Notes/Value Theory/Value theory/Love/Helm",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience/L.A. Paul.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/04-Slides/Personal Identity/Personal Identity.md",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/04-Slides/Personal Identity/Personal-identity.yarn.md",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities Searching for moral  autonomy.md",
-    "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities (course).md",
-    "Home.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/personal-identity.yarn",
-    "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-tth.pdf",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-mw.pdf",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/PHIL101B_Syllabus_Compact.md.pdf",
-    "Courses Database/Meta/Assignment Rubrics/First Level.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity/Schectman-Psychological Identity.md",
+    "In Progress Papers/Article The Slow Existential Death of a Spaceman Other Worldly Redemption, Virtual Love, and Real.md",
+    "In Progress Papers/Death of a Spaceman/Introduction.md",
     "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Week 1 - The problems of personal identity.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week15 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2026_intro/week05 summary.md",
-    "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Course Outline/Part 3 REALITY (Metaphysics).md",
+    "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Class Discussion Notes/Class Discussion Notes.base",
+    "Courses Database/Meta/Assignments/Personas.md",
+    "Courses Database/Meta/Assignments/Game-Sessions.pdf",
+    "Courses Database/Meta/Assignments/Game Sessions.md",
+    "Courses Database/Meta/Assignments/Final Project.md",
+    "Courses Database/Meta/Assignments/Assignments.base",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/The-Self/Gallagher-Self.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience/L.A. Paul.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Identity.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/personal-identity.yarn",
+    "In Progress Papers/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities/Social Identity and.md",
+    "In Progress Papers/Death of a Spaceman/Part I - The Spiritually Redeeming Value of Philosophy/Introduction.md",
+    "Courses Database/Courses Database.base",
+    "Home/Projects/Patreon course.md",
+    "Home/Panels/Waiting on me.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity",
+    "Claude outputs/reorg-intro.sh",
+    "Claude outputs/reorg-intro-1.sh",
+    "Claude outputs",
+    "In Progress Papers/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities.md",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/whiteboard.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/sponge.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-yellow.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-white.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-red.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-purple.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-orange.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-green.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-blue.png",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/boardmarker-yellow.png",
     "Untitled.canvas",
     "Scope and Purpose/Scope and Purpose.canvas",
     "Wandering in Darkness.canvas"

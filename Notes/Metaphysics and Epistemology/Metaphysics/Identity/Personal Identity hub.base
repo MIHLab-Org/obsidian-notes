@@ -1,0 +1,63 @@
+filters:
+  and:
+    - topic.contains("personal-identity")
+views:
+  - type: table
+    name: What are persons
+    filters:
+      and:
+        - type == "source-note"
+        - questions.contains("what-are-persons")
+    order:
+      - file.name
+      - thinkers
+      - area
+      - questions
+      - file.backlinks
+  - type: table
+    name: Do our values make us who we are
+    filters:
+      and:
+        - type == "source-note"
+        - questions.contains("values-make-us")
+    order:
+      - file.name
+      - thinkers
+      - area
+      - questions
+      - file.backlinks
+  - type: table
+    name: How do we know what a person is
+    filters:
+      and:
+        - type == "source-note"
+        - questions.contains("knowing-persons")
+    order:
+      - file.name
+      - thinkers
+      - area
+      - questions
+      - file.backlinks
+  - type: table
+    name: Course material
+    filters:
+      and:
+        - type != "source-note"
+        - type != "hub"
+    groupBy:
+      property: course
+      direction: ASC
+    order:
+      - file.name
+      - course
+      - type
+      - sources
+  - type: table
+    name: All notes
+    order:
+      - file.name
+      - type
+      - thinkers
+      - area
+      - questions
+      - course

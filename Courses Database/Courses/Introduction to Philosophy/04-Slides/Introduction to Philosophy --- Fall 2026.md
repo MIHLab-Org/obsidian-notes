@@ -1,3 +1,13 @@
+---
+type: slides
+topic:
+  - personal-identity
+course:
+  - Introduction to Philosophy
+sources:
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Plant-God-Minds/Plantinga-God-Minds]]"
+  - "[[Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne/Personal Identity and Swineburne]]"
+---
 # Introduction to Philosophy --- Fall 2026
 
 ---
