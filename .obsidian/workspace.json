@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
+                "file": "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity/Schectman-Psychological Identity.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd"
+              "title": "Schectman-Psychological Identity"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "a7ad040221c8180c",
@@ -231,22 +230,24 @@
       "yarn-spinner-editor:Open Yarn node graph": false
     }
   },
-  "active": "7107a8cf71bb03b9",
+  "active": "cd7a1d83e7dcc04f",
   "lastOpenFiles": [
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity/Schectman-Psychological Identity.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Identity.md",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-Narrative/Schechtman-Narrative.md",
     "Notes/Metaphysics and Epistemology/Plantinga/God and Other Minds.md",
+    "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
+    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
     "Home.md",
     "Notes/Metaphysics and Epistemology/Plantinga",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Swineburne/Personal Identity and Swineburne.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-Narrative/Schechtman-Narrative.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Identity.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience/L.A. Paul.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity/Schectman-Psychological Identity.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-identity",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/The-Self/Gallagher-Self.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Parfit-Reasons-Persons/Parfit-Reasons-Persons.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity/Characterization.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Personal-Identity-Notes/Personal Identity.md",
-    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
     "Notes/Value Theory/Value theory/Love/Helm/Helm-Love.md",
     "Notes/Value Theory/Value theory/Love/Helm",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/transformative experience",
@@ -255,7 +256,6 @@
     "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities Searching for moral  autonomy.md",
     "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities (course).md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/personal-identity.yarn",
-    "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-tth.pdf",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-mw.pdf",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/PHIL101B_Syllabus_Compact.md.pdf",
@@ -268,7 +268,6 @@
     "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Week 1 - The problems of personal identity.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week15 slides.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
     "Untitled.canvas",
     "In Progress Papers/RealityCraft/Pasted image 20261109093323.png",
     "In Progress Papers/RealityCraft/Pasted image 20261109093250.png",
