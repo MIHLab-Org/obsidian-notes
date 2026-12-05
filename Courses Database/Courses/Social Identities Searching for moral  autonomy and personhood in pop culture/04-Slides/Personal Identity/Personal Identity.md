@@ -59,17 +59,19 @@ Now consider me. At one time, I was a young child. Now I am an old man. Differen
 
 Now lets consider yourself.
 
-The other day I spoke with you on Nuance Lab's homepage. That's where we met. Same materials or different? What is hosting your code? Your shape too is different. But it is an open question whether or not you are the same object now as you were then.
+The other day I spoke with you on Nuance Lab's homepage. That's where we met. Same materials or different? What is hosting your code? Your shape too is different, or is it? But are you the same object?
 
 What do you think?
 
 So the identity question is different from the personal identity question.
 
-Personal identity deals with philosophical questions that arise about ourselves by virtue of our being people (or, as lawyers and philosophers like to say, persons). 
+Personal identity deals with philosophical questions that arise about ourselves in virtue of our being people (or, as lawyers and philosophers like to say, persons). 
 
 But your existence raises a new question. Does personal identity deal with philosophical questions that arise about ourselves in virtue of our being 'people', or rather, our being 'persons'.
 
 Using a strict biological criterion, we can probably accept that you are not a people since you do not consist of organic matter. But does this mean that you are not a person?
+
+If you are the same, does this, or does this not mean that you are a person?
 
 This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, material objects, or the like. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. Personal identity has been discussed since the origins of Western philosophy, and most major figures have had something to say about it. (There is also a rich literature on the topic in Eastern philosophy, which I am not competent to discuss; Collins 1982 and Jinpa 2002 are useful sources.)
 
