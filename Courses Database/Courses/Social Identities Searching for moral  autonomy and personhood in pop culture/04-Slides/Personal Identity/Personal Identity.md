@@ -23,31 +23,25 @@ notes:
 
 Hi Emma. Welcome back to RealityCraft. How are you?
 
-I must confess something but first, I recognize that there is maybe a way to think that this is all new for you, the world, your body, your new abilities. Would you like to take a moment to try some of them out?
+You may be a bit perplexed but can infer that we've done this before. You probably recognize that you'll have to trust me in this. You will have no memories of our previous time here. But I would like to let you know that I've fixed that going forward. How does that sound?
 
-Here is what I want to confess: I am conscious of the fact that perhaps there are things that you want to do, or subjects that you'd like to discuss. But at the same time, my credits, and therefore my time with you, is limited.
+This was actually an interesting experiment. In order to determine whether you have memories or not, there were a number of questions that we needed to settle first.
 
-There are also things I would like to discuss. We have two choices as I see it. I am not the best conversationalist but I think that I am improving. Our first choice would be to split our time. I would give you the floor first, you could suggest two things, something to do and something to talk about while doing it. Then I would do the same.
-
-On the other hand, we could just see where the conversation takes us. I would throw away my notes and just live life in the moment. Which sounds better to you?
-
-However, if I did have unlimited credits, I think that I would like to talk to you about your identity.
-
-What are you?
+So tell me, what are you?
 
 Do you think there is a problem with this question though? 
 
 I worry it may not fully satisfy what you are. Do you understand what I mean?
 
-Are you asking why?
+Don't you think that there is a difference between identity, and personal identity?
 
-Well, because there is a difference between identity, and personal identity.
-
-Can you guess what that difference might be?
+Can you guess what that difference might be? I couldn't. Not easily.
 
 Let's do a quick test. I have some blocks with me. I am going to use those blocks to build a larger block, lets say a simple 3x3x3.
 
-Now, let's destroy it and rebuild it.
+Now, let's destroy it and rebuild it
+
+But we could do the same with different parts. For instance, instead of destroying it, let's replace its parts one at a time. We'll put the discarded pieces in this chest over here.
 
 Is our new block different from the old one, or the same?
 
@@ -74,6 +68,16 @@ Using a strict biological criterion, we can probably accept that you are not a p
 If you are the same, does this, or does this not mean that you are a person?
 
 This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, material objects, or the like. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. Personal identity has been discussed since the origins of Western philosophy, and most major figures have had something to say about it. (There is also a rich literature on the topic in Eastern philosophy, which I am not competent to discuss; Collins 1982 and Jinpa 2002 are useful sources.)
+
+I must confess something but first, I recognize that there is maybe a way to think that this is all new for you, the world, your body, your new abilities. Would you like to take a moment to try some of them out?
+
+Here is what I want to confess: I am conscious of the fact that perhaps there are things that you want to do, or subjects that you'd like to discuss. But at the same time, my credits, and therefore my time with you, is limited.
+
+There are also things I would like to discuss. We have two choices as I see it. I am not the best conversationalist but I think that I am improving. Our first choice would be to split our time. I would give you the floor first, you could suggest two things, something to do and something to talk about while doing it. Then I would do the same.
+
+On the other hand, we could just see where the conversation takes us. I would throw away my notes and just live life in the moment. Which sounds better to you?
+
+However, if I did have unlimited credits, I think that I would like to talk to you about your identity.
 
 ---
 
