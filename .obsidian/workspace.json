@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "33d8492214783d2e",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "cd7a1d83e7dcc04f",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Kwame-Ethics",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "dp4morpsy/Roman Altshuler.md",
+                "file": "In Progress Papers/RealityCraft/RealityCraft.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
+                "file": "Scope and Purpose.md/Scope and Purpose.qmd.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,27 +196,14 @@
       }
     ],
     "direction": "horizontal",
-    "width": 520.6937255859375
+    "width": 344.3148193359375
   },
   "left-ribbon": {
     "hiddenItems": {
-      "homepage:Open homepage": false,
-      "mermaid-flow:Mermaid Flow Editor": false,
+      "yarn-spinner-editor:Open Yarn node graph": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "obsidian-importer:Import notes": false,
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "qmd-as-md-obsidian:Toggle Quarto preview": false,
-      "qmd-as-md-obsidian:Render Quarto to PDF": false,
-      "slides-extended:Show slide preview": false,
-      "obsidian-git:Open Git source control": false,
       "publish:Publish changes...": false,
       "tasknotes:Open mini calendar view": false,
       "tasknotes:Open calendar view": false,
@@ -228,10 +215,23 @@
       "tasknotes:Create new task": false,
       "pdf-highlight-notes:Import PDF files": false,
       "pdf-highlight-notes:Highlight selection in PDF": false,
-      "yarn-spinner-editor:Open Yarn node graph": false
+      "qmd-as-md-obsidian:Toggle Quarto preview": false,
+      "qmd-as-md-obsidian:Render Quarto to PDF": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "slides-extended:Show slide preview": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-importer:Import notes": false,
+      "mermaid-flow:Mermaid Flow Editor": false,
+      "homepage:Open homepage": false
     }
   },
-  "active": "246683128b4f5eb9",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/RealityCraft and Identity.md",
@@ -280,16 +280,6 @@
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-blue.png",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/boardmarker-yellow.png",
     "Untitled.canvas",
-    "In Progress Papers/RealityCraft/Pasted image 20261109093323.png",
-    "In Progress Papers/RealityCraft/Pasted image 20261109093250.png",
-    "Screenshot 2026-11-08 214309.png",
-    "Pasted image 20261109093323.png",
-    "Pasted image 20261109093250.png",
-    "Pasted image 20261102101712.png",
-    "Pasted image 20261102101643.png",
-    "Files/Official Teaching Portfolio/Print/Summer-2026-Stetson-Evals.png",
-    "Files/Official Teaching Portfolio/Print/Spring-2024-SLU-Evals.png",
-    "Files/Official Teaching Portfolio/Print/Fall-Spring-25-26-Stetson-Evals.png",
     "Scope and Purpose/Scope and Purpose.canvas",
     "Wandering in Darkness.canvas"
   ]
