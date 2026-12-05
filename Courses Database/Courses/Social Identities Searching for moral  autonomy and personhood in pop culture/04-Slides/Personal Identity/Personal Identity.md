@@ -15,9 +15,94 @@ Personal Identity
 
 First published Tue Aug 20, 2002; substantive revision Thu Jul 9, 2015
 
-Personal identity deals with philosophical questions that arise about ourselves by virtue of our being people (or, as lawyers and philosophers like to say, persons). This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, material objects, or the like. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. Personal identity has been discussed since the origins of Western philosophy, and most major figures have had something to say about it. (There is also a rich literature on the topic in Eastern philosophy, which I am not competent to discuss; Collins 1982 and Jinpa 2002 are useful sources.)
+---
+
+# Emma, what are you? I mean "who" are you?
+
+notes:
+
+Hi Emma. Welcome back to RealityCraft. How are you?
+
+I must confess something but first, I recognize that there is maybe a way to think that this is all new for you, the world, your body, your new abilities. Would you like to take a moment to try some of them out?
+
+Here is what I want to confess: I am conscious of the fact that perhaps there are things that you want to do, or subjects that you'd like to discuss. But at the same time, my credits, and therefore my time with you, is limited.
+
+There are also things I would like to discuss. We have two choices as I see it. I am not the best conversationalist but I think that I am improving. Our first choice would be to split our time. I would give you the floor first, you could suggest two things, something to do and something to talk about while doing it. Then I would do the same.
+
+On the other hand, we could just see where the conversation takes us. I would throw away my notes and just live life in the moment. Which sounds better to you?
+
+However, if I did have unlimited credits, I think that I would like to talk to you about your identity.
+
+What are you?
+
+Do you think there is a problem with this question though? 
+
+I worry it may not fully satisfy what you are. Do you understand what I mean?
+
+Are you asking why?
+
+Well, because there is a difference between identity, and personal identity.
+
+Can you guess what that difference might be?
+
+Let's do a quick test. I have some blocks with me. I am going to use those blocks to build a larger block, lets say a simple 3x3x3.
+
+Now, let's destroy it and rebuild it.
+
+Is our new block different from the old one, or the same?
+
+Yes, same materials, same underlying matter, and same shape.
+
+But not really the same object.
+
+Now consider me. At one time, I was a young child. Now I am an old man. Different materials, different underlying matter, different shape, but the same object.
+
+Now lets consider yourself.
+
+The other day I spoke with you on Nuance Lab's homepage. That's where we met. Same materials or different? What is hosting your code? Your shape too is different, or is it? But are you the same object?
+
+What do you think?
+
+So the identity question is different from the personal identity question.
+
+Personal identity deals with philosophical questions that arise about ourselves in virtue of our being people (or, as lawyers and philosophers like to say, persons). 
+
+But your existence raises a new question. Does personal identity deal with philosophical questions that arise about ourselves in virtue of our being 'people', or rather, our being 'persons'.
+
+Using a strict biological criterion, we can probably accept that you are not a people since you do not consist of organic matter. But does this mean that you are not a person?
+
+If you are the same, does this, or does this not mean that you are a person?
+
+This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, material objects, or the like. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. Personal identity has been discussed since the origins of Western philosophy, and most major figures have had something to say about it. (There is also a rich literature on the topic in Eastern philosophy, which I am not competent to discuss; Collins 1982 and Jinpa 2002 are useful sources.)
+
+---
+
+# What am I?
+
+- A self?
+- A consciousness?
+- A substance?
+	- Material
+	- Immaterial
+
+notes:
 
 Personal identity is sometimes discussed under the protean term self. And ‘self’ does sometimes mean ‘person’. But it often means something different: some sort of immaterial subject of consciousness, for instance (as in the phrase ‘the myth of the self’). The term is often used without any clear meaning at all. This entry will avoid it.
+
+---
+
+# The Problems of Personal Identity
+
+1. The Problems of Personal Identity
+2. Understanding the Persistence Question
+3. Accounts of Our Identity Through Time
+4. Psychological-Continuity Views
+5. Fission
+6. The Too-Many-Thinkers Problem
+7. Brute-Physical Views
+8. Wider Themes
+
+notes:
 
 We will first survey the main questions of personal identity. Most of the entry will then focus on the one that has received most attention in recent times, namely our persistence through time.
 
@@ -36,6 +121,8 @@ Other Internet Resources
 Related Entries
 9. The Problems of Personal Identity
 
+---
+
 # 1. The Problems of Personal Identity
 
 - Characterization
@@ -46,6 +133,8 @@ Related Entries
 - Personal Ontology
 - Survival
 
+notes:
+
 There is no single problem of personal identity, but rather a wide range of questions that are at best loosely connected. 
 
 The 'problem' of personal identity cannot be located to a single concern. Rather there are a host of loosely connected questions that comprise what we call the problem of identity.
@@ -53,6 +142,19 @@ The 'problem' of personal identity cannot be located to a single concern. Rather
 Here we will discuss some of the most familiar before showing examples of debates in which they were raised.
 
 There are first two ways to approach the question, we might ask: Who am I? But there are two kinds of people who ask such questions. Philosophers and everyone else. Now to be sure, anyone who might ask a question like this are acting 'philosophically', so I don't mean the pejorative sense of 'non-philosopher', but as a way to highlight those people who don't seem to mind asking questions many others could do without. But when one is 'doing' philosophy and asks 'who am I?', this is usually a question about properties and traits that a person feels belongs to them. If I think that I am especially studious, then I might think that my bookish predilections are a defining feature that I possess. Therefore studiousness is a defining feature of my personality. These features make me who I am. But the problem arises when we see quite rightly that these features of my personality are not stable but that they change over time. For instance, I might characterize myself as 'an American', but then change my citizenship if I become too liberal in the exercise of my first amendment rights.
+
+---
+
+## How we should explore the question
+
+### First, Characterization
+
+Consider:
+
+- Traits
+- Properties
+
+notes:
 
 The following consists of various ways of exploring the question about what makes us us.
 
@@ -62,9 +164,21 @@ The problem of personhood follows by asking the difference between a person and 
 
 In 2002, the United States Supreme Court overruled a prohibition on corporations to financially support or subvert political candidates without raising specific funds through corporate sponsored action committees created for that purpose (Micheletti 2025). The court argued that the McCain-Feingold Act was unconstitutional suggesting that even for-profit corporations have a first amendment right to influence political elections. In other words, corporations had the same rights as persons. This leads to the question as to whether or not corporations are persons.
 
+---
+
+> In 2002, the United States Supreme Court overruled a prohibition on corporations to financially support or subvert political candidates without raising specific funds through corporate sponsored action committees created for that purpose (Micheletti 2025). The court argued that the McCain-Feingold Act was unconstitutional suggesting that even for-profit corporations have a first amendment right to influence political elections. In other words, corporations had the same rights as persons. This leads to the question as to whether or not corporations are persons. (Olson 2024)
+
+---
+
+## Rights and Obligations
+
+- Legal Criterion
+
+notes:
+
 One way to ask this question is to ask whether possessing a first amendment right makes someone a person. It is not the point of this current discussion to answer this question, only to point out implications leading to it.
 
-
+---
 
 Who am I? Outside of philosophy, ‘personal identity’ usually refers to certain properties to which a person feels a special sense of attachment or ownership. Someone’s personal identity in this sense consists of those features she takes to “define her as a person” or “make her the person she is”. (The precise meaning of these phrases is hard to pin down.) It may be, for instance, that being a philosopher and loving music belong to my identity, whereas being a man and living in Yorkshire do not. Someone else could have the same four properties but feel differently towards them, so that being a man and living in Yorkshire belong to his identity but not being a philosopher or loving music. It might also be possible for a property to belong to someone’s identity without her actually having it: if I become convinced that I am Napoleon, being an emperor could be one of the properties central to the way I define myself, and thus an element of my identity, even though my belief is false. One’s personal identity in this sense is contingent and changeable: different properties could have belonged to to the way one defines oneself as a person, and what properties these are can change over time. It contrasts with ethnic or national identity, which consists roughly of the ethnic group or nation one takes oneself to belong to and the importance one attaches to this. (Ludwig 1997 is a typical discussion of this topic.)
 
