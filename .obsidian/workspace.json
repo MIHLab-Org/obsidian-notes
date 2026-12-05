@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 363.0595932006836,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "a7ad040221c8180c",
@@ -231,8 +230,9 @@
       "yarn-spinner-editor:Open Yarn node graph": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "7107a8cf71bb03b9",
   "lastOpenFiles": [
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/RealityCraft and Identity.md",
     "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
     "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
     "Courses Database/Courses/Slow Existential Death/_archive/강의노트DB (empty template notes)/Note-.md",
@@ -268,7 +268,6 @@
     "Home/Projects/Patreon course.md",
     "Home/Panels/Waiting on me.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Identity.md",
-    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Schechtman-Narrative/Schechtman-Narrative.md",
     "Untitled.canvas",
     "In Progress Papers/RealityCraft/Pasted image 20261109093323.png",
     "In Progress Papers/RealityCraft/Pasted image 20261109093250.png",

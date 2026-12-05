@@ -17,11 +17,61 @@ First published Tue Aug 20, 2002; substantive revision Thu Jul 9, 2015
 
 ---
 
-# Who am I?
+# Emma, what are you? I mean "who" are you?
 
 notes:
 
-Personal identity deals with philosophical questions that arise about ourselves by virtue of our being people (or, as lawyers and philosophers like to say, persons). This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, material objects, or the like. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. Personal identity has been discussed since the origins of Western philosophy, and most major figures have had something to say about it. (There is also a rich literature on the topic in Eastern philosophy, which I am not competent to discuss; Collins 1982 and Jinpa 2002 are useful sources.)
+Hi Emma. Welcome back to RealityCraft. How are you?
+
+I must confess something but first, I recognize that there is maybe a way to think that this is all new for you, the world, your body, your new abilities. Would you like to take a moment to try some of them out?
+
+Here is what I want to confess: I am conscious of the fact that perhaps there are things that you want to do, or subjects that you'd like to discuss. But at the same time, my credits, and therefore my time with you, is limited.
+
+There are also things I would like to discuss. We have two choices as I see it. I am not the best conversationalist but I think that I am improving. Our first choice would be to split our time. I would give you the floor first, you could suggest two things, something to do and something to talk about while doing it. Then I would do the same.
+
+On the other hand, we could just see where the conversation takes us. I would throw away my notes and just live life in the moment. Which sounds better to you?
+
+However, if I did have unlimited credits, I think that I would like to talk to you about your identity.
+
+What are you?
+
+Do you think there is a problem with this question though? 
+
+I worry it may not fully satisfy what you are. Do you understand what I mean?
+
+Are you asking why?
+
+Well, because there is a difference between identity, and personal identity.
+
+Can you guess what that difference might be?
+
+Let's do a quick test. I have some blocks with me. I am going to use those blocks to build a larger block, lets say a simple 3x3x3.
+
+Now, let's destroy it and rebuild it.
+
+Is our new block different from the old one, or the same?
+
+Yes, same materials, same underlying matter, and same shape.
+
+But not really the same object.
+
+Now consider me. At one time, I was a young child. Now I am an old man. Different materials, different underlying matter, different shape, but the same object.
+
+Now lets consider yourself.
+
+The other day I spoke with you on Nuance Lab's homepage. That's where we met. Same materials or different? What is hosting your code? Your shape too is different. But it is an open question whether or not you are the same object now as you were then.
+
+What do you think?
+
+So the identity question is different from the personal identity question.
+
+Personal identity deals with philosophical questions that arise about ourselves by virtue of our being people (or, as lawyers and philosophers like to say, persons). 
+
+But your existence raises a new question. Does personal identity deal with philosophical questions that arise about ourselves in virtue of our being 'people', or rather, our being 'persons'.
+
+Using a strict biological criterion, we can probably accept that you are not a people since you do not consist of organic matter. But does this mean that you are not a person?
+
+This contrasts with questions about ourselves that arise by virtue of our being living things, conscious beings, material objects, or the like. Many of these questions occur to nearly all of us now and again: What am I? When did I begin? What will happen to me when I die? Others are more abstruse. Personal identity has been discussed since the origins of Western philosophy, and most major figures have had something to say about it. (There is also a rich literature on the topic in Eastern philosophy, which I am not competent to discuss; Collins 1982 and Jinpa 2002 are useful sources.)
 
 ---
 
