@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 ## Waiting on me
 *Gathered Dec 3 from your project notes, course folders, submission plan and MIHLab plan. Tick items off here as you finish them.*
@@ -10,6 +10,7 @@ updated: 2026-12-03
 - [ ] **Intro:** choose the readings marked TBD in the Spring plan (wk 2 Socratic dialogue, wk 4 Analytic Theism reading, wk 5 metaphysics, wks 11–13 value readings)
 - [ ] **Intro (Dec 14 – Jan 3):** build the full-semester slides from the notes
 - [ ] **Experience Machine:** port the VR contest version to app and browser
+- [ ] **Patristic Bible App (phone test Dec 7, release Dec 11):** merge PR #39; put the `app` folder on Netlify Drop and add it to your home screen; create the Supabase project; run the data steps; spot-check 20 links (#10) → [[Home/Projects/Patristic Bible App|steps]]
 
 **Spring deadlines**
 - [ ] **Social Identity (by Dec 13):** finish the comments → [[In Progress Papers/Social Identities Searching for moral  autonomy and personhood in pop culture/Social Identities|paper]]
