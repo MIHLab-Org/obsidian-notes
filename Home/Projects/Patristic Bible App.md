@@ -3,7 +3,7 @@ tags: [project]
 area: MIHLab
 priority: 1
 status: Now
-next_action: "Test long-press on your phone (Dec 7); spot-check 20 links"
+next_action: "Merge PR #41; add to home screen; spot-check 20 links; rights emails"
 revenue_path: ""
 deadline: 2026-12-11
 url: "https://patristics.netlify.app"
@@ -19,7 +19,10 @@ Long-press a verse of John to see what Chrysostom says about it, then read the h
 - **Database:** loaded: 879 verses, 2,075 paragraphs, 1,415 links.
 
 **Waiting on me**
-- [ ] **Phone test (Dec 7):** open the home-screen icon, go to John 3, long-press verse 16, tap the result. The homily should open with its first paragraph highlighted
+- [x] **Phone test:** long-press John 3:16 opens Homily XXVII, highlighted (passed Dec 6 in Safari)
+- [ ] Merge [PR #41](https://github.com/redapemusic35/Patristics-Bible-App/pull/41) (no blue frame; "heaver" fixed), then reload paragraphs: `python pipeline/load_supabase.py paragraphs links`
+- [ ] Add the app to your home screen (Safari → Share → Add to Home Screen) and open it from the icon: closes issue #5
+- [ ] v0.1 pitches can go out on Dec 11
 - [x] Merge [PR #39](https://github.com/redapemusic35/Patristics-Bible-App/pull/39)
 - [x] Put the app on Netlify and open it on your phone
 - [x] Create the Supabase project
