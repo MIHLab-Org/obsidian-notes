@@ -10,7 +10,6 @@ deadline:
 home: "[[Courses Database/Courses/RealityCraft with Emma/RealityCraft with Emma (course)]]"
 url: "https://www.youtube.com/watch?v=hJQ5r9_5umI"
 open: ["Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 2 - Two Emmas.md", "Courses Database/Courses/RealityCraft with Emma/_resources/Production checklist.md"]
-focus_task: "[[TaskNotes/Tasks/RealityCraft - write and record Episode 2a]]"
 ---
 
 # RealityCraft with Emma

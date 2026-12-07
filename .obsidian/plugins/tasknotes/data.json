@@ -494,6 +494,22 @@
     "isRunning": false,
     "timeRemaining": 1500
   },
-  "lastPomodoroDate": "2026-10-18",
-  "lastNotifiedReleaseVersion": "5.1.1"
+  "lastPomodoroDate": "2026-12-07",
+  "lastNotifiedReleaseVersion": "5.1.2",
+  "pomodoroHistory": [
+    {
+      "id": "1796650616043",
+      "startTime": "2026-12-07T08:36:56.043-05:00",
+      "endTime": "2026-12-07T08:37:07.660-05:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-07T08:36:56.043-05:00",
+          "endTime": "2026-12-07T08:37:07.660-05:00"
+        }
+      ]
+    }
+  ]
 }

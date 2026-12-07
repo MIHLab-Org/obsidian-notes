@@ -1,11 +1,10 @@
 // MIHLab Focus — one button to start work on a project or task:
 //  - opens the note's working files side by side (frontmatter `open:`),
-//  - starts a TaskNotes pomodoro for its task (the note itself if it is a task,
-//    otherwise its `focus_task:`),
+//  - starts a TaskNotes pomodoro (tied to a task only if the note has `focus_task:`),
 //  - records the main file as the advisor target, so Claude's advisor skill
 //    knows which file to mark up.
-// Also: a ```focus``` code block that lists projects with ▶ Focus buttons, and
-// commands to accept or reject advisor suggestions at the cursor.
+// Also: a ```focus``` code block that lists projects with ▶ Focus buttons.
+// Advisor suggestions (CriticMarkup) are resolved with the Track Changes plugin.
 
 const { Plugin, Notice, Modal, TFile, Setting } = require('obsidian');
 
@@ -43,8 +42,6 @@ module.exports = class MihlabFocus extends Plugin {
         new Notice(`Advisor target: ${f.basename}`);
       },
     });
-    this.addCommand({ id: 'advisor-accept', name: 'Advisor: accept the suggestion at the cursor', editorCallback: (ed) => this.resolve(ed, true) });
-    this.addCommand({ id: 'advisor-reject', name: 'Advisor: reject the suggestion at the cursor', editorCallback: (ed) => this.resolve(ed, false) });
 
     this.addRibbonIcon('timer', 'Focus on this note', () => {
       const f = this.app.workspace.getActiveFile();
@@ -75,6 +72,14 @@ module.exports = class MihlabFocus extends Plugin {
 
   // ---------- focus ----------
   async focus(file) {
+    await this.openWorkingFiles(file);
+    const fm = this.fm(file);
+    const taskFile = this.isTask(file) ? file : this.resolvePath(fm.focus_task, file);
+    await this.startPomodoro(taskFile, file.basename);
+  }
+
+  // Open the note's working files (frontmatter `open:`) side by side, without a timer.
+  async openWorkingFiles(file) {
     const fm = this.fm(file);
     const files = this.list(fm.open).map((r) => this.resolvePath(r, file)).filter(Boolean);
     const missing = this.list(fm.open).length - files.length;
@@ -90,9 +95,6 @@ module.exports = class MihlabFocus extends Plugin {
     }
 
     await this.writeAdvisorTarget(files[0], files.slice(1));
-
-    const taskFile = this.isTask(file) ? file : this.resolvePath(fm.focus_task, file);
-    await this.startPomodoro(taskFile, file.basename);
   }
 
   async startPomodoro(taskFile, label) {
@@ -151,46 +153,12 @@ module.exports = class MihlabFocus extends Plugin {
       const btn = tr.createEl('td').createEl('button', { text: '▶ Focus' });
       btn.title = this.list(fm.open).length ? 'Open its files side by side and start a pomodoro' : 'Open the note and start a pomodoro';
       btn.onclick = () => this.focus(f);
-      const a = tr.createEl('td').createEl('a', { text: f.basename, cls: 'internal-link', href: f.path });
-      a.onclick = (e) => { e.preventDefault(); this.app.workspace.openLinkText(f.path, '', false); };
+      // The name opens the working files themselves (no timer); the project note stays in the background.
+      const a = tr.createEl('td').createEl('a', { text: f.basename, href: '#' });
+      a.title = 'Open the working files side by side';
+      a.onclick = (e) => { e.preventDefault(); this.openWorkingFiles(f); };
       tr.createEl('td', { text: fm.status || '' });
       tr.createEl('td', { text: fm.next_action || '' });
-    }
-  }
-
-  // ---------- advisor accept / reject ----------
-  resolve(ed, accept) {
-    const cur = ed.getCursor();
-    const line = ed.getLine(cur.line);
-    const re = /(~~([\s\S]*?)~~|\{\+([\s\S]*?)\+\})((?:\[\^adv\d+\])*)|(\[\^adv\d+\])/g;
-    let m, hit = null;
-    while ((m = re.exec(line))) {
-      if (cur.ch >= m.index && cur.ch <= m.index + m[0].length) { hit = m; break; }
-    }
-    if (!hit) return new Notice('No advisor suggestion at the cursor.');
-    let replacement, refs;
-    if (hit[5]) { replacement = ''; refs = [hit[5]]; }                       // bare comment marker
-    else if (hit[2] !== undefined) { replacement = accept ? '' : hit[2]; refs = hit[4].match(/\[\^adv\d+\]/g) || []; }   // deletion
-    else { replacement = accept ? hit[3] : ''; refs = hit[4].match(/\[\^adv\d+\]/g) || []; }                            // insertion
-    ed.replaceRange(replacement, { line: cur.line, ch: hit.index }, { line: cur.line, ch: hit.index + hit[0].length });
-    this.dropUnusedFootnotes(ed, refs);
-  }
-
-  dropUnusedFootnotes(ed, refs) {
-    for (const ref of refs) {
-      const id = ref.slice(2, -1); // adv12
-      const text = ed.getValue();
-      const uses = text.split(ref).length - 1;
-      const defStart = text.indexOf(`[^${id}]:`);
-      if (defStart === -1) continue;
-      if (uses > 1) continue; // still referenced by another mark (the definition itself counts once)
-      const lines = text.split('\n');
-      const i = text.slice(0, defStart).split('\n').length - 1;
-      let j = i + 1;
-      while (j < lines.length && /^( {2,}|\t)\S/.test(lines[j])) j++;
-      // Remove the definition lines (and the line break after them).
-      const to = j < lines.length ? { line: j, ch: 0 } : { line: lines.length - 1, ch: lines[lines.length - 1].length };
-      ed.replaceRange('', { line: i, ch: 0 }, to);
     }
   }
 };
