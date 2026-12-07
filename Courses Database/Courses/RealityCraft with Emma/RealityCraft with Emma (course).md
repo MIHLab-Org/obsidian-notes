@@ -25,7 +25,7 @@ Course record: [[Courses Database/Courses/RealityCraft with Emma/RealityCraft wi
 - **00-Syllabus** · (empty)
 - **01-Schedule** · [[Courses Database/Courses/RealityCraft with Emma/01-Schedule/Episode plan|Episode plan]]
 - **02-Readings** · [[Courses Database/Courses/RealityCraft with Emma/02-Readings/Readings|Readings]]
-- **03-Lecture-Notes** · [[Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 1 - What are you|Episode 1 - What are you]] · [[Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 2 - Memory and identity|Episode 2 - Memory and identity]]
+- **03-Lecture-Notes** · [[Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 1 - What are you|Episode 1 - What are you]] · [[Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 2 - Two Emmas|Episode 2 - Two Emmas]] · [[Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 3 - Many agents|Episode 3 - Many agents]] · [[Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 4 - Memory and identity|Episode 4 - Memory and identity]]
 - **04-Slides** · (empty)
 - **05-Assignments** · (empty)
 - **06-Rubrics** · shared rubrics in Meta: [[Courses Database/Meta/Assignment Rubrics/First Level|First Level]] · [[Courses Database/Meta/Assignment Rubrics/Second Level|Second Level]] · [[Courses Database/Meta/Assignment Rubrics/Third Level|Third Level]]

@@ -1,0 +1,9 @@
+{
+  "id": "mihlab-focus",
+  "name": "MIHLab Focus",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "One button per project: open its working files side by side, start a TaskNotes pomodoro, and set the advisor target. Accept or reject advisor suggestions at the cursor.",
+  "author": "MIHLab",
+  "isDesktopOnly": false
+}

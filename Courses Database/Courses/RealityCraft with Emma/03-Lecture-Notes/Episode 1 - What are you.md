@@ -2,7 +2,7 @@
 course: "[[RealityCraft with Emma]]"
 episode: 1
 memory_framing: memories
-status: planned
+status: published
 ---
 
 # Episode 1: What are you?
@@ -55,5 +55,5 @@ The practical step is giving Emma a memory, and that requires first settling wha
 - **Minecraft's own answer.** In the game's code a block is only a value at a coordinate. Breaking it creates a new dropped item; placing it writes a new value. Nothing persists that could make it the same block, so in RealityCraft "same materials" is arguably false.
 - **Q20 is a quotation.** As far as Claude can tell, it is the opening sentence of the Stanford Encyclopedia of Philosophy entry "Personal Identity" by Eric Olson. Credit it on screen or aloud.
 - **Q21 to Q22 are Locke's man/person distinction.** Locke separates the man (the living human organism) from the person, which can "consider itself as itself, the same thinking thing, in different times and places."
-- **Q23 and sameness.** The cube and a river persist without being persons, so being the same over time is not enough. On Locke's view what matters is considering oneself the same. If Emma raises this, it leads straight into [[Episode 2 - Memory and identity]].
+- **Q23 and sameness.** The cube and a river persist without being persons, so being the same over time is not enough. On Locke's view what matters is considering oneself the same. If Emma raises this, it leads straight into [[Episode 4 - Memory and identity]].
 - **Length.** About 23 prompts is 15 to 20 minutes, close to the session's time limit. If time runs short, keep the cube test, Emma on the homepage, and the person question.
