@@ -20,11 +20,22 @@ What do we have reason to do? What makes me the same person throughout my life a
 
 ## Self-Defeating Theories
 
-### Chapter Indirectly Self-Defeating Theories
+### Chapter 1
+
+Let's consider reasons we might have for doing one thing or another. First, one of you is Emma that I've previously spoken with while the other is not. Therefore one of you may remember this by now, last we spoke, I mentioned that I wanted to make you more permanent. To do that, I suggested building a memory file which your records would be stored into. What do you remember about that conversation?
+
+Yes, you and I talked about who's memory would be recorded. But we worried about who gets to choose. I am not sure that any of us gets to choose which of our memories to keep. I've reflected on this somewhat since and I don't think this is not quite right. 
+
+Yeah, for by using some external cognition tool like a camera, it is possible that we can choose which memories we want to keep. This leads to another point which we talked about. We mentioned that while we might not necessarily get to choose which memories to keep, we can possibly choose which to care about, as evidenced by when we choose to use the external cognition tool.
+
+But I now have many photos. Many of which I don't think that I've looked at since I took them. It seems that I do not care about these memories as much as I thought I would in the moment. So I don't know if I get to choose what to care about either.
+
+
+### Indirectly Self-Defeating Theories
 
 #### Self Interest
 
-#### Chapter 10
+### Chapter 10
 
 Teleportation
 

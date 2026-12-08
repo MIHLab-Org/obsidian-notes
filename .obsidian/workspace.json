@@ -6,7 +6,6 @@
       {
         "id": "4509724f8bf84da7",
         "type": "tabs",
-        "dimension": 63.184438040345825,
         "children": [
           {
             "id": "e7a7b303c61786dc",
@@ -28,44 +27,35 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Parfit-Reasons-Persons/Parfit-Reasons-Persons.md",
+                "file": "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Parfit-Reasons-Persons"
+              "title": "Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd"
             }
           }
         ],
         "currentTab": 1
       },
       {
-        "id": "75d698fa00c02b6a",
+        "id": "080fe767980e187d",
         "type": "tabs",
-        "dimension": 36.81556195965418,
         "children": [
           {
-            "id": "a213ebd1de618727",
+            "id": "153979d98f333e0a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "In Progress Papers/Rational Choice Theory/Cognitive 2.md",
-                "mode": "preview",
-                "source": false
+                "file": "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.pdf",
+                "page": 1,
+                "left": -27,
+                "top": 796,
+                "zoom": 0.5588235294117647
               },
-              "icon": "lucide-file",
-              "title": "Cognitive 2"
-            }
-          },
-          {
-            "id": "a2338571a5e196cd",
-            "type": "leaf",
-            "state": {
-              "type": "tasknotes-pomodoro-view",
-              "state": {},
-              "icon": "clock",
-              "title": "Pomodoro"
+              "icon": "lucide-file-text",
+              "title": "Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd"
             }
           }
         ]
@@ -299,44 +289,43 @@
       "track-changes:Open pending changes overview": false
     }
   },
-  "active": "81fcfcc93956b461",
+  "active": "153979d98f333e0a",
   "lastOpenFiles": [
+    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
+    "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.pdf",
+    "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.log",
+    "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.aux",
+    "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.tex",
+    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd_files/mediabag",
+    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd_files",
+    "Files/Official Teaching Portfolio/Print/4 Reynolds Teaching Statement.qmd",
+    "Files/Official Teaching Portfolio/Print/4-Reynolds-Teaching-Statement.tex",
+    "Files/Official Teaching Portfolio/Print/4 Reynolds Teaching Statement_files/mediabag",
+    "Files/Official Teaching Portfolio/Print/4 Reynolds Teaching Statement_files",
+    "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Parfit-Reasons-Persons/Parfit-Reasons-Persons.md",
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 2 - Two Emmas.md",
+    "In Progress Papers/RealityCraft/RealityCraft.md",
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 3 - Many agents.md",
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 1 - What are you.md",
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 1 transcript (2026-12-05).md",
-    "In Progress Papers/RealityCraft/RealityCraft.md",
-    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
     "In Progress Papers/Rational Choice Theory/Cognitive 2.md",
     "Claude outputs/advisor backups/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd 2026-12-07 0853.md",
-    "Claude outputs/advisor backups",
     "Home.md",
     "Claude outputs/advisor-target.md",
     "Home/Projects/Cognitive Homelessness.md",
-    "TaskNotes/Views/calendar-default.base",
-    "TaskNotes/Views/tasks-default.base",
-    "TaskNotes/Tasks/sedtR9Xvs",
     "In Progress Papers/_Submissions/Submission plan.md",
     "Home/Projects/Patristic Bible App.md",
     "TaskNotes/Tasks/RealityCraft - write and record Episode 2a.md",
     "TaskNotes/Tasks/Social Identity - finish the comments.md",
     "TaskNotes/Tasks/Intro - Reality+ chapter notes.md",
     "TaskNotes/Tasks/Cognitive Homelessness - advisor comments and FPA draft.md",
-    "TaskNotes/Tasks",
-    "In Progress Papers/Rational Choice Theory/~$gnitive_Homelessness_FPA_advisor-comments.docx",
-    "In Progress Papers/Rational Choice Theory/~$gnitive_Homelessness_FPA_footnotes_advisor-comments.docx",
     "Home/Panels/RealityCraft series.md",
     "Home/Panels/Plan to Jan 11.md",
     "Home/Projects/RealityCraft with Emma.md",
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 4 - Memory and identity.md",
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 3 - Memory and identity.md",
-    "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/sedIhFETn",
-    "Courses Database/Courses/RealityCraft with Emma/01-Schedule/sedJDndnN",
-    "Courses Database/Courses/RealityCraft with Emma/01-Schedule/sedFMRJ33",
     "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/04-Slides/Personal Identity/Personal Identity.md",
     "Courses Database/Courses/RealityCraft with Emma/02-Readings/Readings.md",
-    "Courses Database/Courses/RealityCraft with Emma/RealityCraft with Emma.md",
-    "Courses Database/Courses/RealityCraft with Emma/_resources/Production checklist.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/whiteboard.png",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/sponge.png",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-yellow.png",
