@@ -1,6 +1,8 @@
 ---
 title: Cognitive Homelessness and Maximizing the Unexpected
-Author: Montaque Reynolds
+author: Montaque Reynolds
+abstract: Sam Carter argues that opaque decision problems reflect an agent's perspective from inside a state they are in after they have acquired some information about that state. However, it is possible that the agent not know what state she is in fact in. Therefore, it is possible for agents to instead perform acts which their plan suggests at a state she is not in fact in. In her Wandering in Darkness, I argue that Stump makes a distinction between propositional testimony and non-propositional narrative. This account gives us reason to think that direct experience is the only route, and that narrative is a form of it. As such, at least some transformative decision problems are transparent decision problems that can be rationally decided.
+keys: planningformistakes, wandering
 format: pdf
 include-in-header:
   text: |
@@ -9,8 +11,6 @@ include-in-header:
 
 #planningformistakes 
 #wandering
-
-Sam Carter argues that opaque decision problems reflect an agent's perspective from inside a state they are in after they have acquired some information about that state. However, it is possible that the agent not know what state she is in fact in. Therefore, it is possible for agents to instead perform acts which their plan suggests at a state she is not in fact in. In her Wandering in Darkness, I argue that Stump makes a distinction between propositional testimony and non-propositional narrative. This account gives us reason to think that direct experience is the only route, and that narrative is a form of it. As such, at least some transformative decision problems are transparent decision problems that can be rationally decided.
 
 Philosophers are often concerned with normative questions about how people should decide to act rather than descriptive ones about how they in fact do decide to act. According to most normative decision theories, we should do whatever action has the most valuable outcome. However normative decision theories cannot always guide us through important decisions (Carter 2026; Isaacs and Russell 2023; Salow 2018; Gallow 2021; Isaacs and Levinstein 2024). We are imperfect beings and our imperfect epistemic access to the state of the world imposes limits on our ability to follow Maximize Value (cf. Jackson 1991; Howard-Snyder 1997; Lenman 2000). This is because our credences are too opaque for us to always be able to identify the acts which maximize expected value, either (cf. Smith 2010; Srinivasan 2015; Lasonen-Aarnio 2019;2024; Lasonen 2025; Hughes 2021). This is known as an opaque decision problem (ODT). We often act while in one state as though we were in another (Gallow 2021). As I argue here, decision theory grows out of a long tradition in consequentialism and epistemology. These decisions often branch across more than one major tradition: values; where we ask "what should we value?" and epistemology; where we ask "how might I know what is valuable?" 
 

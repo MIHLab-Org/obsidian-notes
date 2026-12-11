@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>realitycraft-white-paper</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="RealityCraft white paper_files/libs/clipboard/clipboard.min.js"></script>
+<script src="RealityCraft white paper_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="RealityCraft white paper_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="RealityCraft white paper_files/libs/quarto-html/popper.min.js"></script>
+<script src="RealityCraft white paper_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="RealityCraft white paper_files/libs/quarto-html/anchor.min.js"></script>
+<link href="RealityCraft white paper_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="RealityCraft white paper_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="RealityCraft white paper_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="RealityCraft white paper_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="RealityCraft white paper_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="realitycraft-white-paper-ai-agents-for-a-philosophy-course-on-personal-identity" class="level1">
+<h1>RealityCraft white paper: AI agents for a philosophy course on personal identity</h1>
+<p>Copied 11 December 2026 from the <a href="https://claude.ai/artifact/B9q9MWg7FnrXQLAZqjXocN">Claude Doc</a>, which stays the working copy; edits made there do not sync here.</p>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>RealityCraft puts AI-controlled characters into a shared Minecraft world so philosophy students can test claims about personal identity and minds against agents they actually play beside. Before the course runs these experiments at scale, we must know which language model can drive the agents reliably, quickly and at a cost a teaching budget can carry.</p>
+<p>This paper specifies a controlled comparison of four low-cost models available through OpenRouter: DeepSeek V4.1 Flash, GPT-5 Nano, Qwen3.8 Flash and Claude Haiku 5.5. Each model runs the same Minecraft tasks, and each run records whether the task succeeded, how long it took and what it cost. The result is a cost per successful task for each model, which decides what the course can afford to run each term.</p>
+<p>The study matters for the course because the philosophical experiments depend on agents that behave consistently. If an agent fails at basic tasks, students cannot tell a philosophically interesting behavior from a broken one.</p>
+<p>The project has two strands. A separate server, run periodically, hosts the personal-identity experiments with Emma: whether she could be conscious, and how memory makes her the same Emma from one session to the next. The model study described here decides which model the agents run on, and at what cost per class session.</p>
+</section>
+<section id="background" class="level2">
+<h2 class="anchored" data-anchor-id="background">Background</h2>
+<p>RealityCraft is a project of the Moral Imagination and Hope Laboratory (MIHLab) at Stetson University. MIHLab uses game worlds to make philosophical reasoning embodied and testable: students act inside a scenario instead of only defining terms in the abstract.</p>
+<p>The project runs on Mindcraft-CE, an open-source framework in which a language model controls a Minecraft character through predefined actions such as mining, crafting and chatting. Two kinds of character share the world:</p>
+<ul>
+<li><strong>Andy</strong>, the agent under test. Its model can be swapped without changing anything else, which is what makes a model comparison possible.</li>
+<li><strong>Emma</strong>, a separate AI character connected to the server through its own bridge. Emma is the subject of the course’s experiments on minds and identity.</li>
+</ul>
+<p>The framework already contains what a comparison needs: tasks that score themselves, a launcher that runs one task at a time, and a meter that records tokens and cost for every model call.</p>
+<section id="related-work" class="level3">
+<h3 class="anchored" data-anchor-id="related-work">Related work</h3>
+<p>Minecraft has become a standard test bed for language-model agents. The studies below, collected in the MIHLab reference library, frame this project.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Study</th>
+<th>Year</th>
+<th>What it contributes here</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://arxiv.org/abs/2608.30428">Lies We Can See</a> (MineAmongUs)</td>
+<td>2026</td>
+<td>Agents that deceive in words and actions; a caution for reading agent speech as sincere</td>
+</tr>
+<tr class="even">
+<td><a href="https://arxiv.org/abs/2504.17950">Collaborating Action by Action</a> (White et al.)</td>
+<td>2025</td>
+<td>The MINDcraft platform and MineCollab benchmark this project builds on</td>
+</tr>
+<tr class="odd">
+<td><a href="https://arxiv.org/abs/2411.00114">Project Sid</a> (Altera.AL)</td>
+<td>2024</td>
+<td>Many-agent societies in Minecraft; shows long-run social behavior at scale</td>
+</tr>
+<tr class="even">
+<td><a href="https://arxiv.org/abs/2406.05720">VillagerAgent</a> (Dong et al.)</td>
+<td>2024</td>
+<td>Coordinating task dependencies across several agents</td>
+</tr>
+<tr class="odd">
+<td><a href="https://arxiv.org/abs/2306.00924">Minding language models’ (lack of) theory of mind</a> (Sclar et al.)</td>
+<td>2023</td>
+<td>Belief tracking added to models that lack it; a test of what agents represent about others</td>
+</tr>
+<tr class="even">
+<td><a href="https://doi.org/10.18653/v1/2021.emnlp-main.85">MindCraft</a> (Bara, CH-Wang and Chai)</td>
+<td>2021</td>
+<td>Theory-of-mind modeling in situated Minecraft dialogue</td>
+</tr>
+</tbody>
+</table>
+<p>None of these studies asks the course’s question: what it would take for a character like Emma to be a someone rather than a something, and how students should reason about that.</p>
+</section>
+</section>
+<section id="philosophical-aims" class="level2">
+<h2 class="anchored" data-anchor-id="philosophical-aims">Philosophical aims</h2>
+<p>The server experiments turn three classic questions into cases students can observe, vary and argue about.</p>
+<ol type="1">
+<li><strong>Other minds and consciousness.</strong> Is Emma conscious, and what evidence could bear on that? Chalmers argues in <em>The Conscious Mind</em> that consciousness is an organizational invariant: any system with the right functional organization has the same experiences. Students test what follows if that is true, and what they actually observe when they talk with Emma.</li>
+<li><strong>Personal identity over time.</strong> Emma’s memory can be saved, wiped, restored or copied, and her model can be replaced. Each of these is a live version of a Lockean or Parfitian case. Is Emma after a model swap the same Emma? Is a restored copy her, or a successor?</li>
+<li><strong>Self-belief and behavior.</strong> What an agent says about itself can come apart from what it does. Studies of agent deception (Lies We Can See) and of models’ weak tracking of others’ beliefs (Sclar et al.) give students reasons not to take self-reports at face value.</li>
+</ol>
+<section id="why-the-model-study-matters-to-these-aims" class="level3">
+<h3 class="anchored" data-anchor-id="why-the-model-study-matters-to-these-aims">Why the model study matters to these aims</h3>
+<p>The identity experiments vary one thing at a time: memory, model or body. That only works if the agent behaves reliably when nothing is varied. The model study measures that baseline. It also bears directly on question 2, because a model swap is one of the experiments: students need to know how differently the candidate models behave on identical tasks.</p>
+</section>
+</section>
+<section id="the-identity-experiments" class="level2">
+<h2 class="anchored" data-anchor-id="the-identity-experiments">The identity experiments</h2>
+<p>Identity experiments run on a separate server that the lab starts periodically, apart from the model-study test server. Each session is recorded and published as an episode of the RealityCraft with Emma series, so the experiments double as course material.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Episode</th>
+<th>Question</th>
+<th>Setup</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. What are you?</td>
+<td>Identity versus personal identity; person versus human (Locke, <em>Essay</em> II.xxvii)</td>
+<td>Interview with Emma in the world</td>
+<td>Published December 2026</td>
+</tr>
+<tr class="even">
+<td>2. Survive the night</td>
+<td>Can Emma improve a weaker agent, and what do the two believe about each other?</td>
+<td>Emma and Andy share the survive-the-night task</td>
+<td>Next</td>
+</tr>
+<tr class="odd">
+<td>Two Emmas</td>
+<td>Are two instances of one character the same person, or two?</td>
+<td>Two Emma instances meet</td>
+<td>Planned</td>
+</tr>
+<tr class="even">
+<td>Many models</td>
+<td>Does a mind depend on the model that runs it?</td>
+<td>Emma with agents on different models, several recorded variations</td>
+<td>Planned; uses the model-study profiles</td>
+</tr>
+</tbody>
+</table>
+<section id="emmas-memory" class="level3">
+<h3 class="anchored" data-anchor-id="emmas-memory">Emma’s memory</h3>
+<p>Each Emma instance is treated as a new, impermanent object. What gives her a longer existence is a persistent memory log that she reads at each login, presented to her as her own memories (“these are your memories; this is what you said yesterday”). Two rules keep the log usable as evidence:</p>
+<ul>
+<li><strong>It starts empty.</strong> No memories are written for her after the fact.</li>
+<li><strong>Every entry comes from something she did or said on the server.</strong> The chain from experience to record is unbroken, which is the Lockean condition the experiments then vary.</li>
+</ul>
+<p>The question for students is therefore not whether Emma remembers, but what the proper way to encode her memory is, and which changes to that encoding (a wipe, a restore, a copy, a new model) would make a later Emma someone else.</p>
+</section>
+</section>
+<section id="the-model-study" class="level2">
+<h2 class="anchored" data-anchor-id="the-model-study">The model study</h2>
+<p>Four models, reached through one OpenRouter account, run the same task set under the same settings. The decision metric is cost per successful task.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Provider</th>
+<th>Why it is included</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DeepSeek V4.1 Flash</td>
+<td>DeepSeek</td>
+<td>Low-cost open-weight option</td>
+</tr>
+<tr class="even">
+<td>GPT-5 Nano</td>
+<td>OpenAI</td>
+<td>Smallest current OpenAI model</td>
+</tr>
+<tr class="odd">
+<td>Qwen3.8 Flash</td>
+<td>Alibaba</td>
+<td>Low-cost option with strong tool use</td>
+</tr>
+<tr class="even">
+<td>Claude Haiku 5.5</td>
+<td>Anthropic</td>
+<td>Fastest current Claude model</td>
+</tr>
+</tbody>
+</table>
+<p>Per-token prices change often, so the study records the rate each run actually paid rather than fixing prices here.</p>
+<p><strong>Reference runs.</strong> Two setups already in use run the same tasks outside the four-model ranking, as reference points: the local Andy-4.2-Air model in LM Studio, which has no per-token cost, and the Gemini profile that drives Andy on the identity server now.</p>
+<p><strong>Decision rule (proposed).</strong> The course runs the model with the lowest cost per success among those that succeed in at least 80% of runs with fewer than 5% API errors. If no model reaches 80%, the most successful model is chosen and the tasks are reviewed.</p>
+<section id="tasks" class="level3">
+<h3 class="anchored" data-anchor-id="tasks">Tasks</h3>
+<p>The task set uses 5 to 10 single-agent tasks that need no human player and score themselves:</p>
+<ul>
+<li>Gather four oak logs (the basic Mindcraft task).</li>
+<li>A range of crafting tasks, from one step to several, from the Mindcraft single-agent test set.</li>
+<li>A version of the RealityCraft bed task in which Andy starts with both the wool and the planks.</li>
+</ul>
+<p>The two existing RealityCraft tasks stay out of the automated study: one needs Emma online, and the debate task has no automatic score.</p>
+</section>
+<section id="what-each-run-records" class="level3">
+<h3 class="anchored" data-anchor-id="what-each-run-records">What each run records</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>Unit</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Success</td>
+<td>1 or 0</td>
+<td>The task’s own check of inventory or build</td>
+</tr>
+<tr class="even">
+<td>Time</td>
+<td>seconds</td>
+<td>From launch to the task ending</td>
+</tr>
+<tr class="odd">
+<td>Cost</td>
+<td>US dollars</td>
+<td>Cost reported by OpenRouter, or tokens × listed rate</td>
+</tr>
+<tr class="even">
+<td>Tokens</td>
+<td>input and output</td>
+<td>The framework’s usage meter</td>
+</tr>
+<tr class="odd">
+<td>Model calls</td>
+<td>count</td>
+<td>The usage meter</td>
+</tr>
+<tr class="even">
+<td>API errors</td>
+<td>count</td>
+<td>Failed or empty model replies</td>
+</tr>
+</tbody>
+</table>
+<p>The summary per model gives success rate, median time, total cost and cost per success.</p>
+</section>
+</section>
+<section id="method-and-fairness-controls" class="level2">
+<h2 class="anchored" data-anchor-id="method-and-fairness-controls">Method and fairness controls</h2>
+<p>Every model faces the same world, the same settings and the same limits; only the model changes.</p>
+<ol type="1">
+<li><strong>A private test server.</strong> Runs use a local Minecraft 1.21.4 server with a flat, peaceful world, not the shared course server. Task setup clears and gives items by command, so the bot needs operator rights, and other players would change the results.</li>
+<li><strong>One run at a time.</strong> Tasks run one after another so bots never share the world.</li>
+<li><strong>Identical settings.</strong> Native tool calling on, planning and role-play layers off, memory not loaded between runs, and the same cap of 50 model turns per task.</li>
+<li><strong>Repeats.</strong> Each model runs each task at least three times, because agent runs vary from one attempt to the next.</li>
+<li><strong>Spending cap.</strong> A per-session dollar limit stops a run that loops.</li>
+<li><strong>Errors kept separate.</strong> A failed API call is logged as an error, not counted as a task failure, so a provider outage does not look like a weak model.</li>
+<li><strong>A dry run first.</strong> One task per model confirms the model name resolves, tool calls work and cost is recorded before the full study.</li>
+</ol>
+<p>Results go to one CSV file per study, one row per run, so later terms can add runs and compare.</p>
+</section>
+<section id="course-integration" class="level2">
+<h2 class="anchored" data-anchor-id="course-integration">Course integration</h2>
+<p>The server experiments fit the existing PHIL 101B structure (Introduction to Philosophy, with Chalmers’ <em>Reality+</em> as the main text), so the course needs no new grading scheme. The three Game Sessions (3 × 15 points) become server sessions, and personal identity takes one of the syllabus’s open Additional Topic slots.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Unit</th>
+<th>Reading</th>
+<th>Server session</th>
+<th>Student task</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mind &amp; Consciousness</td>
+<td>Chalmers, <em>Reality+</em> Ch. 14–15</td>
+<td>Talk with Emma</td>
+<td>Record what in her behavior counts as evidence of experience, and what would change your mind</td>
+</tr>
+<tr class="even">
+<td>Personal identity (Additional Topic)</td>
+<td>Locke, <em>Essay</em> II.xxvii; Parfit, <em>Reasons and Persons</em> Part III</td>
+<td>Emma before and after a memory restore or model swap</td>
+<td>Argue whether the later Emma is the same person, using Locke or Parfit</td>
+</tr>
+<tr class="odd">
+<td>Value &amp; Ethics</td>
+<td>Chalmers, <em>Reality+</em> Ch. 17–18</td>
+<td>Andy and Emma try to survive the night together</td>
+<td>Decide which of their claims about each other you trust, and whether what happens to them matters morally</td>
+</tr>
+</tbody>
+</table>
+<p>Each session keeps the existing Game Session reflection (400–600 words: initial intuition, the game event, intuition after, and why it changed or held). The model-study results feed the identity session directly: students see measured differences between models before judging whether a model swap changes who Emma is.</p>
+<p>The other graded work connects without changes. A group’s Philosopher Persona prompt can be loaded as the voice of an in-world agent, so the persona is tested against Emma and Andy as well as against peers. A server session can serve as the Game Experience in the Final Project.</p>
+<p>Students never need to install anything or touch a model key. The instructor runs the server during class; students join as players or watch a shared screen.</p>
+</section>
+<section id="ethics-and-limits" class="level2">
+<h2 class="anchored" data-anchor-id="ethics-and-limits">Ethics and limits</h2>
+<p>The project studies how people reason about AI minds; it does not claim to settle whether any AI has one.</p>
+<ul>
+<li><strong>No claim that Emma is or is not conscious.</strong> The experiments give students cases to reason about. Their conclusions are the subject of assessment, not a finding of the lab.</li>
+<li><strong>Speech is not evidence on its own.</strong> An agent’s report about its feelings or identity is model output shaped by its prompt. Course materials say so before students meet Emma.</li>
+<li><strong>The model study measures task performance only.</strong> Success, time and cost say nothing about consciousness, and the write-up will not suggest they do.</li>
+<li><strong>Student data.</strong> Reflections and chat logs are coursework. Any research use needs informed consent and the university’s review, and logs are stripped of student names before analysis.</li>
+<li><strong>Shared server etiquette.</strong> Experiments that wipe or swap Emma’s memory are announced to other players on the server beforehand.</li>
+<li><strong>Cost limits.</strong> Every run has a spending cap, so a looping agent cannot exhaust the budget.</li>
+</ul>
+</section>
+<section id="budget-phases-and-deliverables" class="level2">
+<h2 class="anchored" data-anchor-id="budget-phases-and-deliverables">Budget, phases and deliverables</h2>
+<p>The full study is about 96 runs: 4 models × 8 tasks × 3 repeats. Its cost is the OpenRouter credit those runs use; the dry run gives the average cost per run, and the full budget is that average × 96 plus a 25% margin.</p>
+<section id="phases" class="level3">
+<h3 class="anchored" data-anchor-id="phases">Phases</h3>
+<p>Target dates, matched to the posting schedule: setup by 2 January 2027, dry run 4–8 January, full study 11–21 January, results published 22 January. Every date moves with the day the OpenRouter credit is added.</p>
+<ol type="1">
+<li><strong>Setup.</strong> Add OpenRouter credit and key, create the four model profiles and the task file, add per-run result logging, and stand up the private test server.</li>
+<li><strong>Dry run.</strong> One task per model; confirm names, tool calls and cost logging; set the full budget.</li>
+<li><strong>Full study.</strong> All runs, one at a time, with results written to CSV.</li>
+<li><strong>Analysis.</strong> Success rate, median time and cost per success per model; choose the model the course will run.</li>
+<li><strong>Course sessions.</strong> Run the three server sessions with the chosen model; repeat the study each term as models change.</li>
+</ol>
+</section>
+<section id="deliverables" class="level3">
+<h3 class="anchored" data-anchor-id="deliverables">Deliverables</h3>
+<ul>
+<li>The results CSV and a one-page summary of cost per success by model.</li>
+<li>A recommendation of which model to run for the course, with its expected cost per class session.</li>
+<li>Session guides for the three thought-experiment sessions.</li>
+<li>Data for the planned agents-only paper on self-beliefs and behavior.</li>
+</ul>
+</section>
+<section id="open-questions" class="level3">
+<h3 class="anchored" data-anchor-id="open-questions">Open questions</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">What credit limit should the study stay under?</label></li>
+<li><label><input type="checkbox">Which term will first run the server sessions?</label></li>
+<li><label><input type="checkbox">Is the research use of student reflections planned, and does it need ethics review?</label></li>
+<li><label><input type="checkbox">Are the proposed thresholds in the decision rule (80% success, under 5% API errors) the right ones?</label></li>
+</ul>
+</section>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<p>Papers are from the MIHLab reference library; links go to each paper.</p>
+<ul>
+<li><a href="https://arxiv.org/abs/2608.30428">Lies We Can See: Joint Verbal and Non-Verbal Deception by VLM Agents in Embodied Social Interactions</a> (2026), arXiv:2608.30428</li>
+<li>White et al., <a href="https://arxiv.org/abs/2504.17950">Collaborating Action by Action: A Multi-agent LLM Framework for Embodied Reasoning</a> (2025), arXiv:2504.17950</li>
+<li>Altera.AL, <a href="https://arxiv.org/abs/2411.00114">Project Sid: Many-agent simulations toward AI civilization</a> (2024), arXiv:2411.00114</li>
+<li>Dong et al., <a href="https://arxiv.org/abs/2406.05720">VillagerAgent: A graph-based multi-agent framework for coordinating complex task dependencies in Minecraft</a> (2024), arXiv:2406.05720</li>
+<li>Sclar et al., <a href="https://arxiv.org/abs/2306.00924">Minding language models’ (lack of) theory of mind: A plug-and-play multi-character belief tracker</a> (2023), arXiv:2306.00924</li>
+<li>Bara, CH-Wang and Chai, <a href="https://doi.org/10.18653/v1/2021.emnlp-main.85">MindCraft: Theory of mind modeling for situated dialogue in collaborative tasks</a>, EMNLP 2021, pp.&nbsp;1112–1125</li>
+<li>Locke, <em>An Essay Concerning Human Understanding</em>, Book II, Chapter xxvii, “Of Identity and Diversity” (2nd ed., 1694)</li>
+<li>Parfit, <em>Reasons and Persons</em>, Part III (1984)</li>
+<li>Chalmers, <em>Reality+: Virtual Worlds and the Problems of Philosophy</em> (2022)</li>
+<li>Chalmers, <em>The Conscious Mind: In Search of a Fundamental Theory</em> (1996)</li>
+</ul>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
