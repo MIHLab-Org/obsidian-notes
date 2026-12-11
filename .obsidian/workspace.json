@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#Kwame-Ethics",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -77,16 +77,6 @@
               },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
-            }
-          },
-          {
-            "id": "e6ee1859ce0c1871",
-            "type": "leaf",
-            "state": {
-              "type": "tc-pending-overview",
-              "state": {},
-              "icon": "list-checks",
-              "title": "Pending changes (whole vault)"
             }
           }
         ]
@@ -128,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "In Progress Papers/RealityCraft/RealityCraft.md",
+                "file": "dp4morpsy/Roman Altshuler.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -171,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Scope and Purpose.md/Scope and Purpose.qmd.md",
+                "file": "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,43 +189,22 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "b52553a2366b2388",
-            "type": "leaf",
-            "state": {
-              "type": "tc-review-panel",
-              "state": {},
-              "icon": "message-square",
-              "title": "CriticMarkup review"
-            }
           }
         ],
         "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 344.3148193359375
+    "width": 520.6937255859375
   },
   "left-ribbon": {
     "hiddenItems": {
-      "mihlab-focus:Focus on this note": false,
-      "yarn-spinner-editor:Open Yarn node graph": false,
+      "homepage:Open homepage": false,
+      "mermaid-flow:Mermaid Flow Editor": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "publish:Publish changes...": false,
-      "tasknotes:Open mini calendar view": false,
-      "tasknotes:Open calendar view": false,
-      "tasknotes:Open tasks view": false,
-      "tasknotes:Open agenda view": false,
-      "tasknotes:Open Kanban board": false,
-      "tasknotes:Open Pomodoro timer": false,
-      "tasknotes:Create new task": false,
-      "pdf-highlight-notes:Import PDF files": false,
-      "pdf-highlight-notes:Highlight selection in PDF": false,
-      "qmd-as-md-obsidian:Toggle Quarto preview": false,
-      "qmd-as-md-obsidian:Render Quarto to PDF": false,
+      "obsidian-importer:Import notes": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -243,16 +212,25 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
+      "qmd-as-md-obsidian:Toggle Quarto preview": false,
+      "qmd-as-md-obsidian:Render Quarto to PDF": false,
       "slides-extended:Show slide preview": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-importer:Import notes": false,
-      "mermaid-flow:Mermaid Flow Editor": false,
-      "homepage:Open homepage": false,
-      "track-changes:Open CriticMarkup review panel": false,
-      "track-changes:Open pending changes overview": false
+      "publish:Publish changes...": false,
+      "tasknotes:Open mini calendar view": false,
+      "tasknotes:Open calendar view": false,
+      "tasknotes:Open tasks view": false,
+      "tasknotes:Open agenda view": false,
+      "tasknotes:Open Kanban board": false,
+      "tasknotes:Open Pomodoro timer": false,
+      "tasknotes:Open Pomodoro statistics": false,
+      "tasknotes:Create new task": false,
+      "pdf-highlight-notes:Import PDF files": false,
+      "pdf-highlight-notes:Highlight selection in PDF": false,
+      "yarn-spinner-editor:Open Yarn node graph": false
     }
   },
-  "active": "7f612bff3d69863a",
+  "active": "7107a8cf71bb03b9",
   "lastOpenFiles": [
     "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.pdf",
     "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
@@ -269,10 +247,12 @@
     "Courses Database/Courses/RealityCraft with Emma/_resources/RealityCraft white paper_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css",
     "Courses Database/Courses/Slow Existential Death/04-Slides/Personhood.md",
     "Courses Database/Courses/RealityCraft with Emma/RealityCraft with Emma.md",
-    "Courses Database/Courses/RealityCraft with Emma/01-Schedule/Episode plan.md",
     "Courses Database/Courses/Social Identities Searching for moral  autonomy and personhood in pop culture/04-Slides/Personal Identity/Personal Identity.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
-    "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
+    "Courses Database/Courses/RealityCraft with Emma/_resources/Production checklist.md",
+    "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 2 - Memory and identity.md",
+    "Courses Database/Courses/RealityCraft with Emma/02-Readings/Readings.md",
+    "Courses Database/Courses/RealityCraft with Emma/01-Schedule/Episode plan.md",
+    "Courses Database/Courses/RealityCraft with Emma/_resources",
     "Courses Database/Courses/RealityCraft with Emma/RealityCraft with Emma (course).md",
     "Files/Official Teaching Portfolio/Print/3 Research Statement.md",
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 3 - Two Emmas.md",
@@ -280,26 +260,27 @@
     "Courses Database/Courses/RealityCraft with Emma/03-Lecture-Notes/Episode 5 - Memory and identity.md",
     "Courses Database/Courses/RealityCraft with Emma/01-Schedule/Social media schedule.md",
     "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+    "Courses Database/Courses/Slow Existential Death/Slow Existential Death (course).md",
     "Courses Database/Courses/Slow Existential Death/_archive/강의노트DB (empty template notes)/Note-.md",
     "Courses Database/Courses/Slow Existential Death/03-Lecture-Notes/Week 1 - The problems of personal identity.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Osman - SEP on Identity/Characterization.md",
-    "Courses Database/Courses/Course Epistemology/03-Lecture-Notes/Class Discussion Notes/Knowledge and Context.md",
+    "Courses Database/Courses/Course Epistemology/03-Lecture-Notes/Class Discussion Notes/Class Discussion Notes.base",
+    "Courses Database/Courses/Course Epistemology/03-Lecture-Notes/Class Discussion Notes/Virtue Epistemology and the.md",
+    "Courses Database/Courses/Course Epistemology/03-Lecture-Notes/Class Discussion Notes/Naturalized Epistemology and the.md",
     "Courses Database/Courses/Course Epistemology/03-Lecture-Notes/Class Discussion Notes/Epistemic Closure.md",
     "Courses Database/Courses/Course Epistemology/03-Lecture-Notes/Class Discussion Notes/Defining Knowledge.md",
-    "In Progress Papers/Rational Choice Theory/Cognitive 2.md",
-    "Home.md",
-    "Courses Database/Meta/Assignment Rubrics/First Level.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/whiteboard.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/sponge.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-yellow.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-white.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-red.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-purple.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-orange.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-green.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/chalk-blue.png",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Fall 2026 reveal deck/plugin/chalkboard/img/boardmarker-yellow.png",
+    "Courses Database/Courses/Philosophers in the Verse - Personal Identity/Philosophers in the Verse - Personal Identity/07-Exams-Quizzes/README.md",
     "Untitled.canvas",
+    "In Progress Papers/RealityCraft/Pasted image 20261109093323.png",
+    "In Progress Papers/RealityCraft/Pasted image 20261109093250.png",
+    "Screenshot 2026-11-08 214309.png",
+    "Pasted image 20261109093323.png",
+    "Pasted image 20261109093250.png",
+    "Pasted image 20261102101712.png",
+    "Pasted image 20261102101643.png",
+    "Files/Official Teaching Portfolio/Print/Summer-2026-Stetson-Evals.png",
+    "Files/Official Teaching Portfolio/Print/Spring-2024-SLU-Evals.png",
+    "Files/Official Teaching Portfolio/Print/Fall-Spring-25-26-Stetson-Evals.png",
     "Scope and Purpose/Scope and Purpose.canvas",
     "Wandering in Darkness.canvas"
   ]
