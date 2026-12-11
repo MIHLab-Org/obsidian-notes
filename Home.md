@@ -22,6 +22,15 @@ rows:
       - width: 7
         widget:
           type: embed
+          target: "[[Home/Panels/Plan to Jan 11]]"
+      - width: 5
+        widget:
+          type: embed
+          target: "[[Home/Panels/RealityCraft series]]"
+  - columns:
+      - width: 7
+        widget:
+          type: embed
           target: "[[Home/Panels/Spring timeline]]"
       - width: 5
         widget:

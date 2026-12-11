@@ -2,7 +2,7 @@
 tags: [project]
 area: Games
 priority: 1
-status: Now
+status: Next
 next_action: "Port VR contest version to app and browser; promotion"
 revenue_path: "subscription"
 deadline: 

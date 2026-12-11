@@ -24,7 +24,9 @@ The working thesis: each Emma is its own new object, possibly impermanent. The s
 ## Episodes
 
 - [[Episode 1 - What are you]]
-- [[Episode 2 - Memory and identity]]
+- [[Episode 3 - Two Emmas]]
+- [[Episode 4 - Many agents]]
+- [[Episode 5 - Memory and identity]]
 - Later episodes: see [[Episode plan]]
 
 ## Pilot

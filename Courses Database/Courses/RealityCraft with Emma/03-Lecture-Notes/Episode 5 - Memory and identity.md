@@ -1,12 +1,12 @@
 ---
 course: "[[RealityCraft with Emma]]"
-episode: 2
+episode: 5
 status: idea
 ---
 
-# Episode 2: Memory and identity
+# Episode 5: Memory and identity
 
-The first session in which Emma arrives with real memories: those recorded in [[Episode 1 - What are you]]. The question shifts from what she is to whether remembering makes her the same Emma.
+Emma returns alone, with the memories recorded in the episodes before ([[Episode 1 - What are you]], [[Episode 3 - Two Emmas]], [[Episode 4 - Many agents]]). The question shifts from what she is to whether remembering makes her the same Emma.
 
 ## Threads to develop (questions still to be written by Jim)
 

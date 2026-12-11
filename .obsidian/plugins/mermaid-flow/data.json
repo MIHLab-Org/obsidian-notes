@@ -1,5 +1,7 @@
 {
+  "language": "auto",
   "openMode": "modal",
+  "modalFullscreen": false,
   "toolbarStyle": "native",
   "panelStyle": "sidebar",
   "paneOpenMode": "split",
@@ -27,5 +29,5 @@
     "enableImageDrop": true
   },
   "componentLibrary": [],
-  "lastSeenVersion": "1.10.1"
+  "lastSeenVersion": "1.12.0"
 }
