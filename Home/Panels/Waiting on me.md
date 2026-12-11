@@ -30,7 +30,7 @@ updated: 2026-12-06
 - [ ] **The Quest:** transfer your den leader certification from Missouri to Florida; promotion; port to an app or store
 
 **RealityCraft with Emma** (added Dec 6)
-- [ ] Install bridge v0.10.0; choose take 2a or 2b; write its questions; record by Dec 12 → [[Home/Projects/RealityCraft with Emma|project]]
+- [ ] Install bridge v0.10.0; choose take 3a or 3b; write its questions; record by Dec 12 → [[Home/Projects/RealityCraft with Emma|project]]
 - [ ] Facebook page in Buffer: check it is the right page, reconnect if not; fix the "Milhlab" name
 - [ ] TikTok: Business account, bio, Ko-fi link, consider a MIHLab handle
 

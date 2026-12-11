@@ -8,9 +8,10 @@ course: "[[RealityCraft with Emma]]"
 | --- | --- | --- |
 | Pilot (4 Dec 2026) | Personal identity while crafting; what happens when the credits run out | Published |
 | 1 (5 Dec 2026) | [[Episode 1 - What are you]] · [[Episode 1 transcript (2026-12-05)|transcript]] · [video](https://www.youtube.com/watch?v=hJQ5r9_5umI) | Published |
-| 2 | [[Episode 2 - Two Emmas]] | Planning |
-| 3 | [[Episode 3 - Many agents]] | Idea |
-| 4 | [[Episode 4 - Memory and identity]] | Idea |
+| 2 | Survive the night: Emma and Andy share the survive-the-night task. Can Emma improve a weaker agent, and what do the two believe about each other? (see [[RealityCraft white paper]]) | Next |
+| 3 | [[Episode 3 - Two Emmas\|Two Emmas]] | Planning |
+| 4 | [[Episode 4 - Many agents\|Many agents]] | Idea |
+| 5 | [[Episode 5 - Memory and identity\|Memory and identity]] | Idea |
 
 ## Later episodes
 
