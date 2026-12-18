@@ -1,0 +1,9 @@
+{
+  "id": "publish-course-pages",
+  "name": "Publish course pages",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Copies course notes from this vault into the course site repository, commits, and pushes, so GitHub rebuilds the site.",
+  "author": "MIHLab",
+  "isDesktopOnly": true
+}

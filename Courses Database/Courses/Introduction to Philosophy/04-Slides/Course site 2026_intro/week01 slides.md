@@ -23,7 +23,11 @@ format:
     footer: 'PHIL104Q -- Introduction to Logic'
 ---
 
-# Classical Propositional Logic
+# Introduction to the Course
+
+note:
+
+In the edited volume *Thought Experiments in Science and Philosophy*, Tamara Horowitz and Gerald Massey define thought experiments as "attempt[s] to draw instruction from a process of hypothetical reasoning" (Horowitz et al. 1991). Planning and imagination play an important role in many of the activities that we carry out on a daily basis (Schulzke 2014). Some of these activities are associated with escape, daydreaming or fantasy. However, some of the activities that imagination plays an important role in are associated with learning, and enable us to learn about the world as it is. Some other activities centered around planning and imagination can also enable us to learn about ways the world could be. Video games can and often do, function as thought experiments. They can at one time be used to escape or daydream, but they can also be used to help us learn about the world as it is, for instance when we use them to model philosophical problems in metaphysics, values, and epistemology.
 
 ---
 # Course Materials
