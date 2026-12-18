@@ -6,6 +6,7 @@
       {
         "id": "4509724f8bf84da7",
         "type": "tabs",
+        "dimension": 46.677091477716964,
         "children": [
           {
             "id": "e7a7b303c61786dc",
@@ -22,31 +23,42 @@
             }
           },
           {
-            "id": "51759888c55ab912",
-            "type": "leaf",
-            "state": {
-              "type": "tasknotes-release-notes",
-              "state": {},
-              "icon": "book-open",
-              "title": "What's new in TaskNotes 5.2.0"
-            }
-          },
-          {
             "id": "e6c0aefe022cef11",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
+                "file": "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Spring 2027.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "week01 slides"
+              "title": "Introduction to Philosophy --- Spring 2027"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
+      },
+      {
+        "id": "84af52801b605a32",
+        "type": "tabs",
+        "dimension": 53.32290852228303,
+        "children": [
+          {
+            "id": "8315622586e2b1fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Slow Existential Death"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -108,7 +120,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 377.44486236572266,
+    "collapsed": true
   },
   "right": {
     "id": "a7ad040221c8180c",
@@ -258,44 +271,44 @@
       "publish-course-pages:Publish course pages": false
     }
   },
-  "active": "7107a8cf71bb03b9",
+  "active": "8315622586e2b1fe",
   "lastOpenFiles": [
-    "In Progress Papers/Article The Slow Existential Death of a Spaceman Other Worldly Redemption, Virtual Love, and Real.md",
-    "In Progress Papers/Death of a Spaceman/Part I - The Spiritually Redeeming Value of Philosophy/Introduction.md",
-    "Courses Database/Courses/Philosophy of Law Courses/04-Slides/Course site 2026_law/week01-intro slides.md",
-    "Courses Database/Courses/Philosophy of Law Courses/04-Slides/Course site 2026_law/week01 slides.md",
-    "Courses Database/Courses/Philosophy of Law Courses/04-Slides/Slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
-    "Home.md",
-    "Courses Database/Courses/Introduction to Philosophy/02-Readings/Cited works.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week04 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week03 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week02 slides.md",
-    "Courses Database/Courses/Logic/04-Slides/Course site 2025-logic/week06 slides.md",
-    "Courses Database/Courses/Logic/04-Slides/Course site 2025-logic/week02 slides.md",
-    "Courses Database/Courses/Logic/04-Slides/Course site 2025-logic/week01 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 2 Knowledge/Ch 03 Do we know things/Skepticism and the Problem of the External World (TTH).md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Introduction - Adventures in technophilosophy/Is This the Real World How do we know Who Cares.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Ch 02 What is the simulation hypothesis/Week 1 - Chapter 2.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Ch 01 Is this the real life/Week 1 — Is This the Real World.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Ch 01 Is this the real life/Entire Course Notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Spring 2027.md",
+    "Courses Database/Courses/Philosophy of Mind/04-Slides/Philosophy of Mind.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/introduction-spring2026-MW.md",
+    "Courses Database/Courses/Slow Existential Death/The Slow Existential Death.md",
+    "Notion/Moral Imagination and Hope Laboratory/Notero Advanced/Unit Operations An Approach to Videogame Criticism.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
-    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Ch 01 Is this the real life/Review.md",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/Course site 2026_intro/course site home page.md",
-    "In Progress Papers/Death of a Spaceman/Appendices/Appendix F.md",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/MASTER-SYLLABUS-PHIL101B.md",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/PHIL 101B Introduction to Philosophy - Syllabus.md",
-    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/PHIL101B_Syllabus_Compact.md.pdf",
+    "Courses Database/Courses/Introduction to Philosophy/Introduction to Philosophy.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Class Notes.base",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic01 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2026_intro/week05 summary.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic16 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic15 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic14 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic13 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic12 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic11 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic10 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic09 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic08 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic07 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic06 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic05 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic04 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic03 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro/topic02 notes.md",
+    "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Course site 2027_intro",
+    "Course Slides/2026-10-27 08-39-03.mp4",
+    "Courses Database/Courses/Introduction to Philosophy/01-Schedule/Course Outline/Course Outline.md",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week03 slides.md",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-mw.pdf",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/syllabus-intro-tth.pdf",
+    "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/PHIL101B_Syllabus_Compact.md.pdf",
     "Files/Death of a Spaceman-1797523921829.pdf",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Cruickshank-Schmaltz-Goodnews",
     "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.pdf",
     "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.log",
-    "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.aux",
-    "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.tex",
-    "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd_files/mediabag",
     "Untitled.canvas",
     "In Progress Papers/RealityCraft/Pasted image 20261109093323.png",
     "In Progress Papers/RealityCraft/Pasted image 20261109093250.png",

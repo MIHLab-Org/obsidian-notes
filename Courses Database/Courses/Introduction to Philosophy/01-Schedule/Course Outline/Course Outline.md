@@ -7,30 +7,64 @@ Created time: 2026-03-31T16:11:00
 Last edited by: montaque reynolds
 Last edited time: 2026-04-28T08:33:00
 ---
-# Course Introduction
+# Introduction: A Philosophy of Awe and Wonder
 
-## **Introduction Adventures in philosophy**
+# Contemplation and God's Goodness
+
+# Modeling the Real Life: Narrative and the Limits of Analytic Philosophy
+
+# Belief, Knowledge, and Faith
+
+# What can we know?
+
+# What can we prove?
+
+# Verificationism and the simulation hypothesis
+
+# God and Existence
+
+# Tradition and Apologia
+
+# Analytic Theism and Quantum Measurements
+
+# Virtual Narrative and Game Design
+
+# Surviving the Self
+
+# God and Other Minds
+
+# Love thy Neighbor as Thyself
+
+# Otherworldly-Redemption
+
+# The Cognitive Revolution of 1989
 
 **Part 1 VIRTUAL WORLDS**
-    ## Chapter 1 Is this the real life?
-    [Metaphilosophy](https://philpapers.org/browse/metaphilosophy) (**13,652**)
+    
+## Chapter 1 Is this the real life?
+
+[Metaphilosophy](https://philpapers.org/browse/metaphilosophy) (**13,652**)
         Zhuangzi’s butterfly dream
         Narada’s transformation
         Plato’s cave
     <!-- Linked database (not supported by Notion API) -->
-    Three Questions
+
+Three Questions
         Can we know whether or not we’re in a virtual world?
+
 > We can never prove we’re not in a computer simulation because any evidence of ordinary reality—whether the grandeur of nature, the antics of your cat, or the behavior of other people—could presumably be simulated.
 
-        Are virtual worlds real or illusory?
+Are virtual worlds real or illusory?
+
 > Here’s what I think: Simulations are not illusions. Virtual worlds are real. Virtual objects really exist.
 
         Can you lead a good life in a virtual world?
 > Certainly virtual worlds can be dystopian, just as the physical world can be, but they won’t be dystopian merely because they’re virtual. As with most technologies, whether VR is good or bad depends entirely on how it’s used.
-    ## True Philosophical Reflection
+## True Philosophical Reflection
+
 > Our charge against the metaphysician is not that be attempts to employ the understanding in a field where it cannot profitably venture, but that he produces sentences which fail to conform to the conditions under which alone a sentence can be literally significant Nor are we ourselves obliged to talk nonsense in order to show that all sentences of a certain type are necessarily devoid of literal significance. [[Language, Truth and Logic]] 
 
-    A common misunderstanding is that philosophers make meaningless statements.
+A common misunderstanding is that philosophers make meaningless statements.
     Therefore:
 	- We need only formulate the criterion which enables us to test whether a sentence expresses a genuine proposition about a matter of fact, and then point out that the sentences under consideration fail to satisfy it.
 	- We shall first of all formulate the criterion in somewhat vague terms, and then give the explanations which are necessary to render it precise.

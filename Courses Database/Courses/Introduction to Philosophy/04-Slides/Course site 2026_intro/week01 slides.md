@@ -23,7 +23,7 @@ format:
     footer: 'PHIL104Q -- Introduction to Logic'
 ---
 
-# Introduction to the Course
+# Introduction: A Philosophy of Awe and Wonder
 
 note:
 
@@ -34,37 +34,52 @@ In the edited volume *Thought Experiments in Science and Philosophy*, Tamara Hor
 
 **Required**
 
-John Nolt's *Logics* 2nd Edition (pdf)
+Chalmers, David John, and Tim Peacock. 2022. _Reality+: Virtual Worlds and the Problems of Philosophy_. W. W. Norton & Company.
+
+**Additional Recommended**
+
+Reynolds, Montaque. n.d. “Introduction to Philosophy.” Christian Philosophers: Course Bibliography. Accessed December 17, 2026. [https://mihlab.org/tolle-lege/](https://mihlab.org/tolle-lege/).
+
+“Stanford Encyclopedia of Philosophy.” n.d. Accessed December 17, 2026. [https://plato.stanford.edu/](https://plato.stanford.edu/).
+
+“PhilPapers: Online Research in Philosophy.” Accessed December 17, 2026. [https://philpapers.org/](https://philpapers.org/).
+
 
 ---
 # Course Requirements
 
 ---
 
-## Four Homework Sets {.smaller}
-
-* 80 x 4 for a total of 240 points (40% of final grade)
-
-***Homework set 1:*** Thursday Sep 4, Week 2
-
-***Homework set 2:*** Thursday, Sep 18, Week 4
-
-***Homework set 3: *** Thursday, Oct 23, Week 9
-
-***Homework set 4: *** Thursday, Nov 25, Week 14
+Come prepared to engage with assigned readings in class, referencing specific passages as prompted by the instructor. Bring physical or digital copies of readings to class for annotation and short reflections. Submit all assignments via Canvas by the due date. Active participation and regular attendance are essential for success. Success: Active participation, timely submissions, and attendance are key.
 
 ---
 
-## 2 Exams
+Weekly Reflections: Each reflection is worth a possible total of 8 points. There are 12 possible reflections. I will only grade 8 or your best reflections.
 
-* 300 points (50% of final grade)
+Essay Papers 1 & 2 (160 points): Each reflective analysis is worth a possible total of 20 points per category, times 4 categories equals 80 points times 2 reflection pieces. 
 
-***Exam 1:*** Thursday, Oct 2, Week 6
+Quiz 1 & 2 (80 points): Each Quiz is worth a possible total of 10 points per category, times 4 categories equals 40 points times 2 Quizzes. 
 
-***Final Exam:*** Thursday, Dec 9, Week 16
+Presentation: Your grade in this area depends on your preparation and participation in the DND class meetings. We will use the dnd adventure sheet linked here to gage participation. 
+
+Students will be evaluated based on a total of 640 points, with the final grade determined by the percentage of points earned. The components are as follows
+
+---
+
+There are four possible point values for each category: 
+1. An unacceptable category area is worth 1/4 of the possible points for that category. 
+2. One that needs improvement is worth 1/2 of the possible points for that category. 
+3. A good submission is worth 3/4s of the possible points for that category. 2 
+4. An excellent submission will be awarded full points. For each type of assignment, you will be graded on: 
+	- It’s thesis  
+	- The premises supporting the thesis 
+	- The support offered for those premises  
+	- Your evaluation of the material.
 
 ---
 ## Attendance
+
+Attendance will be measured by your weekly reflections. These can only be done in class on the day that they are assigned. I will allocate 5-7 minutes of the start of class. You will then turn it in when you have completed it. I will have the graded assignment to hand back to you the following meeting period.
 
 5% percent of total grade
 
