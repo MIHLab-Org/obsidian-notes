@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Courses Database/Courses/Introduction to Philosophy/02-Readings/Cited works.md",
+                "file": "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cited works"
+              "title": "week01 slides"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 459.38928985595703
+    "width": 200
   },
   "right": {
     "id": "a7ad040221c8180c",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Courses Database/Courses/Introduction to Philosophy/02-Readings/Cited works.md",
+                "file": "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "In Progress Papers/Rational Choice Theory/Cognitive Homelessness and Maximizing the Unexpected-FPA.qmd.md",
+                "file": "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -229,15 +229,18 @@
       "tasknotes:Create new task": false,
       "pdf-highlight-notes:Import PDF files": false,
       "pdf-highlight-notes:Highlight selection in PDF": false,
-      "yarn-spinner-editor:Open Yarn node graph": false
+      "yarn-spinner-editor:Open Yarn node graph": false,
+      "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "7107a8cf71bb03b9",
   "lastOpenFiles": [
+    "Home.md",
+    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
+    "Courses Database/Courses/Introduction to Philosophy/02-Readings/Cited works.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week04 slides.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week03 slides.md",
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week02 slides.md",
-    "Courses Database/Courses/Introduction to Philosophy/04-Slides/Course site 2026_intro/week01 slides.md",
     "Courses Database/Courses/Logic/04-Slides/Course site 2025-logic/week06 slides.md",
     "Courses Database/Courses/Logic/04-Slides/Course site 2025-logic/week02 slides.md",
     "Courses Database/Courses/Logic/04-Slides/Course site 2025-logic/week01 slides.md",
@@ -250,7 +253,6 @@
     "Courses Database/Courses/Introduction to Philosophy/04-Slides/Introduction to Philosophy --- Fall 2026.md",
     "Courses Database/Courses/Introduction to Philosophy/03-Lecture-Notes/Part 1 Virtual Worlds/Ch 01 Is this the real life/Review.md",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/Course site 2026_intro/course site home page.md",
-    "Home.md",
     "In Progress Papers/Death of a Spaceman/Appendices/Appendix F.md",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/MASTER-SYLLABUS-PHIL101B.md",
     "Courses Database/Courses/Introduction to Philosophy/00-Syllabus/PHIL 101B Introduction to Philosophy - Syllabus.md",
@@ -263,7 +265,6 @@
     "In Progress Papers/Death of a Spaceman/_TOC_.md",
     "In Progress Papers/Death of a Spaceman/Front-Matter.md",
     "In Progress Papers/Death of a Spaceman/Introduction.md",
-    "In Progress Papers/Death of a Spaceman/Part V - God and Others/Introduction.md",
     "Notes/Metaphysics and Epistemology/Metaphysics/Identity/Cruickshank-Schmaltz-Goodnews",
     "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.pdf",
     "In Progress Papers/Rational Choice Theory/Cognitive-Homelessness-and-Maximizing-the-Unexpected-FPA.qmd.log",

@@ -52,3 +52,4 @@ rows:
 ```
 
 Edit a project by opening its note in `Home/Projects` and changing `status` (Now, Next, Later, Blocked), `priority`, `next_action` or `deadline`. The tables update on their own.
+******
