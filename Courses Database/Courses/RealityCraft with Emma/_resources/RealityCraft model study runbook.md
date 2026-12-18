@@ -10,7 +10,7 @@ Step-by-step Windows instructions for the four-model OpenRouter comparison descr
 
 ## At a glance
 
-The study is 96 scored runs (4 models × 8 tasks × 3 repeats) plus 48 reference runs, all launched from `run-study.cmd` or `run-study-batch.cmd` in the mindcraft-ce folder, with every result written to `study-logs\results.csv`.
+The study is 96 scored runs (4 models × 8 tasks × 3 repeats) plus 48 reference runs, all launched from `run-study.cmd` or `run-study-batch.cmd` in the mindcraft-ce-modeltest folder, with every result written to `study-logs\results.csv`.
 
 | Item | Value |
 | --- | --- |
@@ -25,39 +25,38 @@ The study is 96 scored runs (4 models × 8 tasks × 3 repeats) plus 48 reference
 | Full study | 11–21 Jan 2027 |
 | Results published | 22 Jan 2027 |
 
-Claude added these new files to your mindcraft-ce folder for the study. No existing file was changed.
+Everything runs from your model-test copy of mindcraft, `mindcraft-ce-modeltest`. The four compared bots are your own eval profiles there. Claude added these new files beside them; no existing file was changed.
 
 | New file | What it does |
 | --- | --- |
-| `profiles\study-deepseek.json`, `study-gptnano.json`, `study-qwen.json`, `study-haiku.json` | The four compared bots (StudyDeepSeek, StudyGPTNano, StudyQwen, StudyHaiku) |
-| `profiles\study-local.json`, `study-gemini.json` | The two reference bots (StudyLocal, StudyGemini) |
+| `profiles\evalLocal.json`, `profiles\evalGemini.json` | The two reference bots (evalLocal, evalGemini) |
 | `tasks\realitycraft\model_study_tasks.json` | The 8 study tasks |
 | `run-study.ps1` + `run-study.cmd` | Runs one task with one model, then appends one row to the results CSV |
 | `run-study-batch.ps1` + `run-study-batch.cmd` | Runs one full repeat (every task × every model) in a rotating order |
+| `run-local-study.ps1`, `run-local-study-batch.ps1` + their `.cmd` files | The local model track (see that section) |
 
-The scripts have not been run yet on Windows; the dry run is where they get tested.
+The scripts have not been run yet on Windows; the dry run is where they get tested. Earlier copies of these files in your main `mindcraft-ce` folder (`profiles\study-*.json`, `run-study*`, `run-local-study*`, `tasks\realitycraft\model_study_tasks.json`) are not used and can be deleted. mindcraft's own `tasks\run_task_file.py` and `tasks\analyse_results.py` are not used either: `run-study.cmd` replaces the first, and Step 8 replaces the second.
 
 ## Before you start
 
-Everything runs on the Windows desktop from `C:\Users\Administrator\Desktop\MIHLab\RealityCraft\mindcraft-ce`. Check each item once before the dry run.
+Everything runs on the Windows desktop from `C:\Users\Administrator\Desktop\MIHLab\RealityCraft\mindcraft-ce-modeltest`. Its `settings-1.js` already points at the test server (`lr-htdocs.tun.ply.gg:25570`, Minecraft 1.21.6, mindserver port 8094). Check each item once before the dry run.
 
 - [ ] Node 22 is at `C:\node22\node.exe` (the scripts call it directly, so the system Node version does not matter). Test: `C:\node22\node.exe -v` prints v22.x.
-- [ ] `npm install` has been run in mindcraft-ce with Node 22, so `node_modules` matches it.
+- [ ] `npm install` has been run in mindcraft-ce-modeltest with Node 22, so `node_modules` matches it.
 - [ ] Windows PowerShell 5.1 is present (it ships with Windows). The `.cmd` wrappers start it with `-ExecutionPolicy Bypass`, so no system setting needs changing.
-- [ ] Java 21 for Paper 1.21.4 (already in use for your course server).
-- [ ] LM Studio is installed with Andy-4.2-Air loaded as `andy-4.2-air@q2_k` (only for the StudyLocal reference runs).
-- [ ] Your Gemini key is already in `keys.json` (only for the StudyGemini reference runs).
-- [ ] Close `start-two-andys.cmd` and any other mindcraft window before a study run. The study uses mindserver port 8093 so it does not collide with 8092, but other bots would change the world and the OpenRouter spending total.
+- [ ] The test server runs Paper 1.21.6, matching `minecraft_version` in `settings-1.js`, and its playit tunnel is up.
+- [ ] LM Studio is installed with Andy-4.2-Air loaded as `andy-4.2-air@q2_k` (only for the evalLocal reference runs).
+- [ ] For the evalGemini reference runs, copy your Gemini key from the main mindcraft-ce `keys.json` into mindcraft-ce-modeltest's `keys.json`; it is empty there now.
+- [ ] Close any other mindcraft window that joins the test server before a study run. Other bots in the test world would change the results and, with the same key, the OpenRouter spending total.
 
 ## Step 1: OpenRouter credit and key
 
 Use one OpenRouter key for the study and nothing else, because the run script measures each run's cost as the change in that key's total spend.
 
 1. Sign in at [openrouter.ai](https://openrouter.ai) and open **Settings → Credits**. Add the starting credit (USD 10 is enough for the dry run; top up after the dry run gives the real budget).
-2. Open **Settings → Keys → Create Key**. Name it `realitycraft-study` and set a **credit limit** of USD 10 for now. The limit is the hard spending cap: when it is reached, OpenRouter refuses calls and the bot stops.
-3. Copy the key (it starts with `sk-or-`). It is shown once.
-4. Open `keys.json` in the mindcraft-ce folder in Notepad and paste the key between the quotes of `"OPENROUTER_API_KEY": ""`. Leave every other line as it is and save.
-5. Test the key in PowerShell from the mindcraft-ce folder:
+2. mindcraft-ce-modeltest's `keys.json` already holds an OpenRouter key. Open **Settings → Keys**, find that key (OpenRouter shows its first and last characters), and set its **credit limit** to USD 10 for now. The limit is the hard spending cap: when it is reached, OpenRouter refuses calls and the bot stops.
+3. If that key is also used by anything else, create a new key named `realitycraft-study` with the same limit instead, and paste it between the quotes of `"OPENROUTER_API_KEY": ""` in mindcraft-ce-modeltest's `keys.json` (Notepad). Leave every other line as it is.
+4. Test the key in PowerShell from the mindcraft-ce-modeltest folder:
 
 ```powershell
 $k = (Get-Content keys.json -Raw | ConvertFrom-Json).OPENROUTER_API_KEY
@@ -66,22 +65,22 @@ $k = (Get-Content keys.json -Raw | ConvertFrom-Json).OPENROUTER_API_KEY
 
 It should print the key's `label`, `limit` (10) and `usage` (0 or close to it). `usage` is the number the run script reads before and after each run ([OpenRouter: Get current API key](https://openrouter.ai/docs/api/api-reference/api-keys/get-current-api-key)).
 
-Never paste the key into chat, a profile file or the Obsidian vault. Only `keys.json` holds it, and `keys.json` is already listed in mindcraft-ce's `.gitignore`.
+Never paste the key into chat, a profile file or the Obsidian vault. Only `keys.json` holds it.
 
 ## Step 2: Model profiles
 
-The six study profiles are already in `profiles\`. They use mindcraft's built-in prompt (no custom debate prompt), so only the model differs between bots. Your only job here is to confirm each OpenRouter model ID.
+The four compared bots are your eval profiles in `mindcraft-ce-modeltest\profiles\`, which differ only in name and model. Claude added the two reference profiles beside them. Your only job here is to confirm each OpenRouter model ID.
 
-mindcraft-ce routes a model to OpenRouter when its name starts with `openrouter/`; everything after that prefix is the OpenRouter model ID. The IDs below are best guesses, because Claude could not reach OpenRouter's model list from here.
+mindcraft-ce routes a model to OpenRouter when its name starts with `openrouter/`; everything after that prefix is the OpenRouter model ID.
 
 | Profile file | Bot name | `model` value | Confirm |
 | --- | --- | --- | --- |
-| `study-deepseek.json` | StudyDeepSeek | `openrouter/deepseek/deepseek-v4.1-flash` | ID on the model's OpenRouter page |
-| `study-gptnano.json` | StudyGPTNano | `openrouter/openai/gpt-5-nano` | ID on the model's OpenRouter page |
-| `study-qwen.json` | StudyQwen | `openrouter/qwen/qwen3.8-flash` | ID on the model's OpenRouter page |
-| `study-haiku.json` | StudyHaiku | `openrouter/anthropic/claude-haiku-5.5` | ID on the model's OpenRouter page |
-| `study-local.json` | StudyLocal | LM Studio, `andy-4.2-air@q2_k` at `localhost:1234/v1` | Model name in LM Studio's server tab |
-| `study-gemini.json` | StudyGemini | `gemini-flash-lite-latest` (same as AndyCloud) | Nothing |
+| `evalDeepSeek.json` | evalDeepSeek | `openrouter/deepseek/deepseek-v4.1-flash` | ID on the model's OpenRouter page |
+| `evalGPTNano.json` | evalGPTNano | `openrouter/openai/gpt-5-nano` | ID on the model's OpenRouter page |
+| `evalQwenFlash.json` | evalQwenFlash | `openrouter/qwen/qwen3.8-flash` | ID on the model's OpenRouter page |
+| `evalHaiku.json` | evalHaiku | `openrouter/anthropic/claude-haiku-5.5` | ID on the model's OpenRouter page |
+| `evalLocal.json` (new) | evalLocal | LM Studio, `andy-4.2-air@q2_k` at `localhost:1234/v1` | Model name in LM Studio's server tab |
+| `evalGemini.json` (new) | evalGemini | `gemini-flash-lite-latest` (same as AndyCloud) | Gemini key in `keys.json` |
 
 To confirm an ID:
 
@@ -91,34 +90,11 @@ To confirm an ID:
 4. Write down the input and output price per million tokens in the run log's notes. The study records what each run actually paid, but the list price helps explain results.
 5. If the ID differs, open the profile in Notepad and replace only the part after `openrouter/`.
 
-Every study profile looks like this one:
-
-```json
-{
-    "name": "StudyHaiku",
-    "model": "openrouter/anthropic/claude-haiku-5.5",
-    "cooldown": 5000,
-    "use_rp_agent": false,
-    "use_brain_agent": false
-}
-```
-
-The run script adds the rest of the study settings for each run only (local test server, native tools on, memory off, no greeting, 50-turn cap). It passes them through mindcraft's `SETTINGS_JSON` override, so `settings-1.js` stays as it is for your course server.
+The run script adds the study settings for each run only (native tools on, planning and role-play off, memory off, no greeting, 50-turn cap) through mindcraft's `SETTINGS_JSON` override. The server address, port and mindserver port still come from `settings-1.js`, which the scripts don't change. Starting `node main-1.js` by itself still loads all four eval bots at once, as your `settings-1.js` lists them; the study scripts instead start one bot per run.
 
 ## Step 3: Test server prep
 
-The study runs on your existing test server, the second Paper 1.21.4 server you set up purely for testing. The course server on the other computer is never used. The bots run from this desktop and connect to the test server over the network.
-
-**Tell the scripts where the test server is (once)**
-
-Open a Command Prompt and set the test server's address and port. Use `localhost` if the test server runs on this desktop; otherwise use the address you join it with (its LAN IP or its playit address).
-
-```
-setx STUDY_MC_HOST <test server address>
-setx STUDY_MC_PORT <test server port>
-```
-
-Close and reopen the Command Prompt afterwards. Without these, the scripts use `localhost` and port 25565. For a one-off run elsewhere, add `-ServerHost` and `-ServerPort` to any `run-study.cmd` or `run-local-study.cmd` command.
+The study runs on your existing test server, reached through its playit tunnel at `lr-htdocs.tun.ply.gg:25570` (Minecraft 1.21.6). The course server on the other computer is never used. The scripts take the address and port from `mindcraft-ce-modeltest\settings-1.js`, so there is nothing to set here; to point a single run elsewhere, add `-ServerHost` and `-ServerPort` to its command. Do the steps below on the computer that runs the test server.
 
 **Server settings to check**
 
@@ -141,18 +117,18 @@ In the test server's console, run:
 
 ```
 whitelist add <your Minecraft name>
-whitelist add StudyDeepSeek
-whitelist add StudyGPTNano
-whitelist add StudyQwen
-whitelist add StudyHaiku
-whitelist add StudyLocal
-whitelist add StudyGemini
-op StudyDeepSeek
-op StudyGPTNano
-op StudyQwen
-op StudyHaiku
-op StudyLocal
-op StudyGemini
+whitelist add evalDeepSeek
+whitelist add evalGPTNano
+whitelist add evalQwenFlash
+whitelist add evalHaiku
+whitelist add evalLocal
+whitelist add evalGemini
+op evalDeepSeek
+op evalGPTNano
+op evalQwenFlash
+op evalHaiku
+op evalLocal
+op evalGemini
 gamerule doDaylightCycle false
 gamerule doWeatherCycle false
 gamerule doInsomnia false
@@ -172,8 +148,8 @@ The bots must be operators, because each task starts with `/clear` and `/give` c
 One run = one bot, one task, one attempt. The run script starts the bot, waits for the task to end, then writes the result row.
 
 1. Start the test server and wait for `Done` in its console.
-2. For StudyLocal only: start LM Studio's local server with Andy-4.2-Air loaded.
-3. Open a Command Prompt in the mindcraft-ce folder (in File Explorer, type `cmd` in the address bar and press Enter).
+2. For evalLocal only: start LM Studio's local server with Andy-4.2-Air loaded.
+3. Open a Command Prompt in the mindcraft-ce-modeltest folder (in File Explorer, type `cmd` in the address bar and press Enter).
 4. Run, for example:
 
 ```
@@ -220,13 +196,13 @@ The run script logs every run by itself into `study-logs\results.csv` (one row p
 | `result` | `success` (the bot printed "Task finished: Task successful"), `timeout` (task timeout reached), `setup_error` (bot or players missing), `hard_timeout` (script stopped it), `crashed` (ended with none of these) |
 | `success` | 1 for success, otherwise 0 |
 | `seconds` | Launch to end |
-| `cost_usd` | OpenRouter key `usage` after the run minus before (read 20 s after the run ends). 0 for StudyLocal. Blank for StudyGemini |
+| `cost_usd` | OpenRouter key `usage` after the run minus before (read 20 s after the run ends). 0 for evalLocal. Blank for evalGemini |
 | `api_errors` | Count of provider-error lines in the log (disconnects, 4xx/5xx, rate limits, timeouts) |
 | `notes` | Your `-Note` text |
 
 Three checks the script can't do for you:
 
-1. **Gemini cost.** mindcraft gets no cost from Gemini, so `cost_usd` is blank for StudyGemini. After each reference day, read the day's Gemini API spend in Google Cloud Billing (or AI Studio's usage page) and divide it by that day's StudyGemini runs. Put the number in the notes.
+1. **Gemini cost.** mindcraft gets no cost from Gemini, so `cost_usd` is blank for evalGemini. After each reference day, read the day's Gemini API spend in Google Cloud Billing (or AI Studio's usage page) and divide it by that day's evalGemini runs. Put the number in the notes.
 2. **Daily cost check.** At the end of each study day, compare the sum of that day's `cost_usd` with the day's total on OpenRouter's **Activity** page. They should match within a few cents. A big gap means something else used the key.
 3. **Crashed and error runs.** Open the `.out.log` for every `crashed`, `setup_error` or `hard_timeout` row and write the cause in the notes. A run that failed because of the provider (the log is full of API errors) counts as an API error, not a task failure, and gets rerun at the end of the day with the same repeat number and `-Note "rerun"`.
 
@@ -329,7 +305,7 @@ On 21 Jan, score each model from its `phase = full` rows, then apply the rule. F
 | Cost per success | total cost ÷ successes |
 | Median time | median `seconds` of the successful runs |
 
-This PowerShell, run in the mindcraft-ce folder, prints the table (change `full` to `ref` for the reference runs):
+This PowerShell, run in the mindcraft-ce-modeltest folder, prints the table (change `full` to `ref` for the reference runs):
 
 ```powershell
 $phase = 'full'
@@ -354,7 +330,7 @@ Import-Csv study-logs\results.csv | Where-Object phase -eq $phase | Group-Object
 1. Keep the models with success rate ≥ 80% (at least 20 of 24) and API error rate < 5%.
 2. Of those, the course runs the one with the lowest cost per success.
 3. If no model reaches 80%, choose the model with the highest success rate and review the tasks that most models failed before the course sessions.
-4. Report the reference runs beside the ranking, not in it: StudyLocal's success rate at zero token cost, and StudyGemini's success rate and estimated cost.
+4. Report the reference runs beside the ranking, not in it: evalLocal's success rate at zero token cost, and evalGemini's success rate and estimated cost.
 5. Expected cost per class session = cost per success of the chosen model × the number of agent tasks a session runs. Put that number and the table into the white paper's results section on 22 Jan.
 
 ## Local model track
@@ -368,7 +344,7 @@ The local track runs any model loaded in LM Studio on the same 8 tasks, with its
 | `run-local-study.ps1` + `run-local-study.cmd` | One task with one LM Studio model, then one row in `study-logs\local-results.csv` |
 | `run-local-study-batch.ps1` + `run-local-study-batch.cmd` | One repeat of every task for a list of LM Studio models, in rotating order |
 
-Every local run uses the bot name StudyLocal, which is already whitelisted and op'd in Step 3. The script writes a small profile per model into `study-logs\local-profiles\`, so `profiles\` stays as it is.
+Every local run uses the bot name evalLocal, which is already whitelisted and op'd in Step 3. The script writes a small profile per model into `study-logs\local-profiles\`, so `profiles\` stays as it is.
 
 **Setup in LM Studio**
 
@@ -402,7 +378,7 @@ Before each run the script checks that LM Studio lists the model, sends one warm
 | --- | --- |
 | `model_id`, `task`, `repeat`, `result`, `success`, `seconds`, `api_errors`, `notes` | Same as the OpenRouter log |
 | `model_calls` | Model requests the bot made during the run |
-| `tokens` | Prompt + output tokens for those requests, from `bots\StudyLocal\usage.json` |
+| `tokens` | Prompt + output tokens for those requests, from `bots\evalLocal\usage.json` |
 | `bench_tok_per_s` | Output tokens per second on the warm-up benchmark |
 | `gpu_avg_w`, `gpu_max_mem_mb` | Average GPU power and peak GPU memory, sampled every 5 s by `nvidia-smi` (blank without an NVIDIA GPU) |
 | `energy_kwh`, `electricity_usd` | GPU energy for the run and its cost at `-KwhPrice` |
@@ -429,17 +405,17 @@ The Step 8 PowerShell works for this file too after two changes: read `study-log
 | --- | --- | --- |
 | `Node 22 not found at C:\node22\node.exe` | Node files sit in a subfolder | Move `node.exe` and `npm.cmd` up into `C:\node22` (same fix as `start-andy.cmd`) |
 | `ERR_INTERNAL_ASSERTION` on start | A newer Node is being used | The scripts call `C:\node22\node.exe` directly; check that file really is v22 |
-| `OPENROUTER_API_KEY not found` in the log | Key missing from `keys.json` | Repeat Step 1, item 4 |
+| `OPENROUTER_API_KEY not found` in the log | Key missing from `keys.json` | Repeat Step 1, item 3 |
 | "not a valid model ID" or 404 in the log | Wrong OpenRouter ID in a profile | Copy the ID again from the model page (Step 2) |
 | 401 or 402 errors from OpenRouter | Key revoked, or credit/limit used up | Check the key page; add credit or raise the limit |
 | Bot joins, then `Connection throttled` | `connection-throttle` still set | Set `connection-throttle: -1` in `bukkit.yml` and restart the server |
 | Bot is kicked: not whitelisted | Bot name missing from whitelist | `whitelist add <bot name>` in the server console |
 | Bot joins but has no items; chat shows "unknown or incomplete command" | Bot isn't an operator | `op <bot name>` in the server console |
 | `result = setup_error` | A second bot or a stale bot was running | Close other mindcraft windows; check the server's player list is empty between runs |
-| Port 8093 already in use | A previous run's node process is still alive | `taskkill /IM node.exe /F` (this also stops any other mindcraft window) |
+| Port 8094 already in use | A previous run's node process is still alive | `taskkill /IM node.exe /F` (this also stops any other mindcraft window) |
 | Bot only chats, never acts | Model's tool calling isn't working through OpenRouter | Check the model page lists Tools; if it does, note it and treat the model as failing |
 | `cost_usd` is 0 for an OpenRouter model | Usage not posted yet after 20 s | Compare with the Activity page and correct the cell by hand; if it keeps happening, raise the 20 s wait in `run-study.ps1` |
 | Bot stops with "Model usage budget reached" or "cannot be enforced" | The optional `usage_budget` cap in the profile | Remove the cap from that profile, or raise it |
 | The CSV row is missing after a run | `results.csv` was open in Excel | Close Excel; the run's logs are still in `study-logs`, so add the row by hand |
 | Trees or stone run out near spawn | World not restored | Restore `world-backup` (Step 7) |
-| StudyLocal: "My brain disconnected" on every turn | LM Studio server off, or model not loaded | Start LM Studio's server and load `andy-4.2-air@q2_k` |
+| evalLocal: "My brain disconnected" on every turn | LM Studio server off, or model not loaded | Start LM Studio's server and load `andy-4.2-air@q2_k` |

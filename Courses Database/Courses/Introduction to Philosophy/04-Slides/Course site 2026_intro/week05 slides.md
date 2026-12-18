@@ -1,6 +1,6 @@
 ---
 subtitle: "PHIL101B -- Introduction to Philosophy"
-title: "<font style='font-size:1em;'>🗓️ Week 05<br/> Verificationism, Probability, and Meaning</font>"
+title: "<font style='font-size:1em;'>🗓️ Week 05<br/> Chapters 5, 6, and 7 of Reality+</font>"
 author: Prof. [Reynolds](#)
 institute: '[Stetson University](#)'
 date: 02 September 2026
@@ -213,4 +213,50 @@ Only on the assumption that there are no sim blockers, then *most* humanlike bei
 3. Simblockers: However, if conscious sims are impossible, then humanlike sims are impossible.
 4. and if simulations with apparently large universes are rare, then humanlike sims are rare.
 5. Therefore, either there are sim blockers or we are sims.
+
+# Chapter 6: Reality
+
+Consider simblockers
+
+* Sims can't be conscious
+* Simulators will avoid creating conscious sims
+* Sims won't have minds like ours
+* Sims won't experience large universes
+
+## What is Real?
+
+Chalmer's View:
+
+* Virtual Realism: virtual reality is genuine reality, . . . virtual objects are real and not an illusion.
+* Simulation Realism: objects in simulation around us are real and not illusion.
+* Virtual digitilism: objects in virtual reality are digital objects, structures of binary information.
+
+## Defining Real
+
+* Reality: Everything that exists
+* Reality: World or Worlds
+* Reality: a Property
+
+---
+
+### Reality+
+
+* Reality contains many realities
+* Each of these realities are real
+
+> Or more mundanely: the cosmos (everything that exists) contains many worlds (physical and virtual spaces), and the objects in those worlds are real.
+
+# The Really Real
+
+* Reality as existence
+* Reality as causal power
+* Reality as mind independence
+* Reality as non-illusoriness
+* Reality as genuineness
+
+
+
+
+
+
 

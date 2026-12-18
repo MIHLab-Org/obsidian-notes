@@ -206,6 +206,8 @@ Descartes's response is often called a form of foundationalism grounded in what 
 
 (Antonin Artaud):
 
+---
+
 > All true alchemists know that the alchemical symbol is a mirage as the theater is a mirage. And this perpetual allusion to the materials and the principle of the theater found in almost all alchemical books should be understood as the expression of an identity (of which alchemists are extremely aware) existing between the world in which the characters, objects, images, and in a general way all that constitutes the virtual reality of the theater develops, and the purely fictitious and illusory world in which the symbols of alchemy are evolved.
 
 ---
@@ -231,6 +233,7 @@ Susanne Langer: Virtual worlds
 - powers
 - memory
 
+---
 
 ## Are virtual reality devices illusion machines?
 

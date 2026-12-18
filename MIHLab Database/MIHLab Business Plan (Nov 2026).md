@@ -1,24 +1,29 @@
 ---
 tags: [MIHLab, business-plan]
 created: 2026-11-02
+updated: 2026-12-15
 status: draft for Monty's revision
 supersedes: "[[MIHLab Community Events Business Model—Questionnaire]]"
 ---
-# MIHLab Business Plan (November 2026 draft)
+# MIHLab Business Plan (November 2026 draft, revised December 15)
 
 **Moral Imagination and Hope Laboratory (MIHLab)** · Founder: Montaque "Monty" Reynolds, PhD · DeLand, Florida
 
-> **Status:** a working draft that updates the earlier plan, the [[MIHLab Community Events Business Model—Questionnaire|Community Events questionnaire]] (library events and birthday parties, a $22,000 Year-1 target). It folds in everything added since: four program lines, the church-partner decision, and the research done in November 2026. **Every dollar figure below is a placeholder or an example unless it's marked as your own answer.** Sources are linked in §11.
+> **Status:** a working draft that updates the earlier plan, the [[MIHLab Community Events Business Model—Questionnaire|Community Events questionnaire]] (library events and birthday parties, a $22,000 Year-1 target). It folds in everything added since: four program lines, the church-partner decision, and the research done in November 2026. **Every dollar figure below is a placeholder or an example unless it's marked as your own answer.** Sources are linked at the end.
+>
+> **December 15 revision:** adds what changed since November 2 (§3a): the LLC refiling, the Patreon course, *RealityCraft with Emma*, the Ko-fi computer goal, the Patristic Bible App, and the MIHLab Hub, MIHLab's shared operations platform on Oracle Cloud (§9a).
 
 ## 1. Summary
 MIHLab teaches people to think philosophically about who a person is, using narrative media (games, books and stories) as laboratories. It runs **four lines of work**. One shared method links them: *read a text, then step into a world where a choice is genuinely hard, then reflect.*
 
 | Line | What it is | Who it serves | How it earns or is funded | Stage |
 |---|---|---|---|---|
-| **RealityCraft** (research) | LLM agents in Minecraft (Mindcraft-CE) testing how an agent's self-narrative shapes its learning | Researchers, AI labs | Grants, compute credits; later, LLM moral-reasoning evaluation as a service | Server running; benchmark built; questions defined |
+| **RealityCraft** (research) | LLM agents in Minecraft (Mindcraft-CE) testing how an agent's self-narrative shapes its learning | Researchers, AI labs | Grants, compute credits; Ko-fi tips and YouTube from the Emma series; later, LLM moral-reasoning evaluation as a service | Server running; benchmark paper heading for an arXiv preprint; *RealityCraft with Emma* Episode 1 published Dec 5 |
 | **The Quest** (Wilderness Ministry) | Multiday family backpacking or bikepacking trips run as one live story (eduLARP) | Families with children; churches; Scout units | Per-family fee; church adoption; game-master fees | Researched; curriculum drafted; ready for a one-day pilot |
-| **Philosophers in the Verse** (Great Books in Space) | Read philosophy, find its thought experiment, play it out in a space sim; plus the in-game interview series and community game events | Teens, families, adult learners, libraries | Library and event fees; online seasons; sponsorship | Interviews recorded; events priced in the 2026 questionnaire |
-| **Character Games Studio** | Games where players face real moral choices: the Experience Machine and the multiplayer philosophy D&D game | Kids, families, classrooms, churches | Per-title store sales; direct group licenses | Built solo at no cost; Meta store planned first |
+| **Philosophers in the Verse** (Great Books in Space) | Read philosophy, find its thought experiment, play it out in a space sim; plus the in-game interview series and community game events | Teens, families, adult learners, libraries | Patreon course (Reader and Crew tiers); library and event fees; sponsorship | Patreon course running, Crew live Fridays 3 pm; interviews recorded; events priced in the 2026 questionnaire |
+| **Character Games Studio** | Games where players face real moral choices: the Experience Machine and the multiplayer philosophy D&D game | Kids, families, classrooms, churches | Per-title store sales; direct group licenses | Built solo at no cost; Meta store planned first; next: port the VR contest version to app and browser |
+
+**Also under MIHLab (no program line or revenue path yet):** the Patristic Bible App ([patristics.netlify.app](https://patristics.netlify.app): John with Chrysostom's homilies, v0.1) and Tolle Lege (mihlab.org/tolle-lege). Both serve pastors and Bible study leaders.
 
 **Partners and funding base:** churches, youth ministries, Christian schools and co-ops, and faith-based funders (decided October 2026). The audience stays open to anyone, with no belief required.
 
@@ -38,6 +43,20 @@ MIHLab teaches people to think philosophically about who a person is, using narr
 | "Will you sell data? No" | Firm rule: **no participant data is ever used in research.** RealityCraft studies AI agents only |
 | Insurance "not needed until expansion" | The Quest brings minors into the wilderness, so insurance and background checks are needed from the first trip (§8) |
 | Solo | COO (Stephen Snyder) and CTO (Owen Goodwin) named; volunteer Guides planned for The Quest |
+
+## 3a. What changed since November 2
+| Area | Status on December 15 |
+|---|---|
+| Legal | An IRS EIN is issued to MIHLAB LLC, with Monty as sole member. The Articles of Organization were refiled on Sunbiz on Nov 20 with a payment receipt (the first November attempt never went through). |
+| Team | Amanda joins as a fourth team member with a mihlab.org mailbox. Stephen (COO) and Owen (CTO) have **not yet confirmed** their roles or shares. |
+| Online course | Patreon is the course's one home ([patreon.com/cw/mihlab](https://www.patreon.com/cw/mihlab)), with Reader and Crew tiers; the Crew meets live in Star Citizen on Fridays at 3 pm Eastern. A free tier and a Skool page are under consideration. |
+| Media | *RealityCraft with Emma* Episode 1 published Dec 5. Minecraft and AI videos have drawn hundreds of thousands of views; Star Citizen videos a few hundred. Buffer posts to Facebook and YouTube; TikTok is planned. |
+| Fundraising | A Ko-fi goal for community computers: start with one, paired with Monty's own machine, toward five. |
+| New product | Patristic Bible App v0.1 (John with Chrysostom). |
+| Operations | The MIHLab Hub (§9a) is built and tested; next is a local Docker test, then hub.mihlab.org. |
+| Domain | Plan to move mihlab.org's DNS away from IONOS once the current contract allows. |
+
+**What the numbers say:** the audience is on the RealityCraft and AI side, while the paid offer (the Patreon course) sits on the Star Citizen side. That gap matters more for Year-1 income than any line in §7.
 
 ## 4. How the four lines fit together
 ```mermaid
@@ -64,7 +83,8 @@ The **programs** (The Quest and Philosophers in the Verse) reach people. The **s
 - **Gap MIHLab fills:** no published work found tests awe or wonder in agents.
 - **Money:** near-zero costs (owned hardware, $100 AMD compute credit, free API tiers). Funding comes from grants (the Templeton Foundation is the best fit) and later possibly **LLM moral-reasoning evaluation** for clients.
 - **Ethics:** agents only, so likely no IRB review is needed. Keep research and programs separate on paper.
-- **Next 90 days:** run the benchmark on the live server; pick Question 1 as the first study; post a preprint plan.
+- **Public face:** *RealityCraft with Emma*, a video series of philosophical conversations with an AI agent in Minecraft (Episode 1 published Dec 5; Episodes 2–3 next). It is MIHLab's strongest audience draw so far.
+- **Next 90 days:** check arXiv endorsement; finish the benchmark paper and post the preprint; record Episodes 2 and 3; pick Question 1 as the first study.
 - Detail: [MIHLab Research Arm report](https://claude.ai/artifact/LCRXK8zywLFT4MwyYaMSMM) · [[Logs]]
 
 ### 5.2 The Quest: Wilderness Ministry
@@ -87,7 +107,8 @@ The **programs** (The Quest and Philosophers in the Verse) reach people. The **s
 - **What:** read a short text with Shared Inquiry; find its thought experiment (Parfit, Nozick, Descartes); design it into Elite Dangerous, EVE Online or Star Citizen; play; debrief. Alongside it run the **in-universe interview series** (two recorded, two scheduled) and **community game events**.
 - **Your 2026 event assumptions:** library events "$200 dollars to start" in 4-hour blocks; birthday parties at a flat package (10 kids, 2 hours); "4 events per month"; ramping from 1–2 a month to 8 a month by months 7–12; "$50" travel per event; your time at "$30/hr"; a 5-PC lab by "Summer 2027."
 - **Partners:** public libraries (following the BGG Foundation's library model); the Great Books Foundation (Shared Inquiry training); homeschool co-ops; churches hosting game nights.
-- **Hardware:** EVE is free to start; Elite runs on 8 GB machines; Star Citizen needs about 32 GB of RAM.
+- **Online course (Dec 2026):** a paid Patreon course. Each week tests one claim from a public-domain text, then the Crew meets live inside Star Citizen. Open questions: whether to aim it at learners rather than converting gamers (most YouTube viewers are learners), and whether Skool suits course content better than Patreon.
+- **Hardware:** EVE is free to start; Elite runs on 8 GB machines; Star Citizen needs about 32 GB of RAM. Funding now runs through the Ko-fi goal (one community computer first, toward five). Monty is also weighing about ten portable stations, and cloud gaming for Star Citizen.
 - **Next 90 days:** book the first library session; finish and publish the edited interview; open a Discord.
 - Detail: [[MIHLab Great Books in Space Program Research and Planning Guide]]
 
@@ -112,6 +133,8 @@ The **programs** (The Quest and Philosophers in the Verse) reach people. The **s
 | The Quest | Game-master fees for 4 weekends and 2 summer weeks | about $5,000 |
 | Games studio | One title, 500 copies at $10 on Meta | about $3,500 |
 | RealityCraft | Grants not yet applied for | $0 |
+| Patreon course | Member counts not yet known | not estimated |
+| Ko-fi, YouTube | Tips and ad revenue | not estimated |
 | **Total** | | **about $21,900** |
 
 This lands close to your $22,000 target, but only if every event actually happens. At $200 an event, community events alone fall short of your target. Reaching it from events would take an average of about $330 an event, or adding birthday parties. **Grants are the swing factor** and aren't counted.
@@ -128,11 +151,17 @@ This lands close to your $22,000 target, but only if every event actually happen
 | Event travel (your answer: $50 per event) | about $3,350 at 67 events |
 | Optional tech insurance (E&O, cyber), only once games collect data or have revenue | about $3,150 |
 | **Core total** (without the optional tech insurance) | **about $6,600** |
+| MIHLab Hub hosting (Oracle Cloud free tier) | $0 |
+| Hub backups (Backblaze B2, pay per GB) | small; not priced |
+| Zoho Mail paid plan, only if the free plan lacks IMAP for the Hub | not priced |
+| Claude usage, MIHLab share (Monty pays; the LLC reimburses) | not priced |
 
 **Reading it:** Year 1 can pay for itself only if the event ramp holds. Your own labor, at your $30 an hour, isn't in these costs. Trip costs pass through to families or churches.
 
 ## 8. Legal and compliance checklist
-- [ ] **Confirm LLC status.** Your profile says MIHLab is a registered Florida LLC, but the campaign notes say "the LLC doesn't exist." Check Sunbiz.
+- [ ] **Confirm the LLC shows as Active on Sunbiz.** The EIN is already issued to MIHLAB LLC; the Articles were refiled Nov 20 with a receipt. Then keep MIHLab money separate (a business account, and the Claude-usage reimbursement).
+- [ ] **Domain:** check when the IONOS contract ends before moving DNS. Wherever DNS goes, it needs the `hub` record for the Hub.
+- [ ] **Children's data in the Hub:** contacts for parents and leaders only. The contact and playtest forms already ask minors not to give personal details.
 - [ ] **Fiscal sponsor** for tax-deductible gifts, since some faith-based funders can only give through a nonprofit.
 - [ ] **The Quest:** Florida Level 2 background checks for adults working with minors; waivers; insurance (the church's, the outfitter's, or MIHLab's own); Scouting's no-striking rule; Florida seller-of-travel registration if MIHLab sells the trips ($300 plus a bond).
 - [ ] **Studio:** COPPA; age ratings; privacy policy.
@@ -144,27 +173,47 @@ This lands close to your $22,000 target, but only if every event actually happen
 | Role | Who | Notes |
 |---|---|---|
 | Founder and director; game master; researcher | Monty | Teaching four courses in Fall 2026 |
-| COO (priorities, scheduling, the brake) | Stephen Snyder | Also co-editor of the *Annihilating Evil* volume |
-| CTO | Owen Goodwin | Compensated with an equity share |
+| COO (priorities, scheduling, the brake) | Stephen Snyder | Also co-editor of the *Annihilating Evil* volume. Not yet confirmed |
+| CTO | Owen Goodwin | Compensated with an equity share. Not yet confirmed |
+| Team member | Amanda | Has a mihlab.org mailbox and a Hub account; role to define |
 | Guides (The Quest) | Trained church volunteers | After the outfitter's first trips |
 | Agent system | Claude Code "CEO agent" and role agents | In development |
 
+## 9a. Operations: the MIHLab Hub
+**What it is:** MIHLab's shared business platform at **hub.mihlab.org**: Frappe v16 with ERPNext, plus a custom app (`mihlab_hub`), on Oracle Cloud's free ARM server, backed up nightly to Backblaze B2.
+
+**What it solves:** the Obsidian Home dashboard works for one person, but a team of four can't share it, and the old mihlab.org/management page isn't secure. The Hub gives everyone one place for:
+- **Partners and inquiries:** the church, Scout, outfitter, library and funder pipeline, with email history from the four Zoho mailboxes and follow-up reminders. The site's contact form feeds straight into it.
+- **Money:** accounting for MIHLAB LLC (invoices, payments, bank reconciliation, P&L).
+- **Projects and schedule:** the same Now / Next / Later / Blocked fields as the vault, plus tasks, calendar and a Monday 8 a.m. email to each person.
+- **Games:** the philosopher persona library with a review workflow, synced to the game, and public playtest feedback forms.
+- **The website:** edit any words, lists or images on mihlab.org, preview, then publish as one GitHub commit.
+
+**What stays in Obsidian:** courses, papers and all writing. Each Hub record links back to its note.
+
+**Status:** built and tested on fresh sites (the four smoke tests pass). Not yet run: the Docker build, HTTPS and a live Zoho login. Next: a local Docker test on the Windows desktop, then the Oracle server. See the *MIHLab Hub Runbook* (MIHL project).
+
 ## 10. Risks (honest)
-1. **Capacity.** One founder carries four lines while teaching full-time. → Run **one pilot per line per semester**, and let the COO pick the order.
+1. **Capacity.** One founder carries four lines while teaching full-time. Since November the Patreon course, the Emma series, the Patristic Bible App and the Hub build have been added, so this risk has grown. → Run **one pilot per line per semester**, and let the COO pick the order.
 2. **Location.** The Quest and the library events are built on Florida partners, and a move back to the Seattle area is under consideration. → Make the Quest a *church-adoptable* model with a leader kit, so it can travel or be handed to a Florida church.
 3. **Event ramp.** The $22,000 target depends on bookings that haven't happened yet. → Treat 2027 as a proof year and lead with grants.
 4. **Liability with minors in the wilderness.** → Outfitter first, then certifications, insurance and background checks before any overnight.
 5. **Frame drift.** Partners see different faces of MIHLab: ministry to churches, education to libraries, research to funders. → Use one method statement across all of them, with the audience-specific language from the marketing sections.
 6. **Licensing.** EDGE and *Lumen* are non-commercial. → Original MIHLab materials only.
+7. **Team not confirmed.** The plan leans on a COO to choose priorities, and that role isn't agreed yet. → Ask Stephen and Owen directly before Spring classes begin.
+8. **Two systems of record.** The vault and the Hub could drift apart. → Shared records (partners, inquiries, money, project status) live in the Hub; writing stays in Obsidian; each links to the other.
+9. **Audience and offer mismatch.** The audience is on the AI and Minecraft side; the paid offer is on the Star Citizen side (§3a). → Test a paid offer built on RealityCraft before scaling Star Citizen events.
 
 ## 11. Next 12 months (proposal)
 | When | RealityCraft | The Quest | Philosophers in the Verse | Studio |
 |---|---|---|---|---|
-| Nov–Dec 2026 | Run the benchmark; draft the Question 1 design | Talk with Salty Church; WFA course; one-day den pilot | Publish the edited interview; contact a library | Coming Soon page; Discord |
+| Dec 2026 – Jan 10 (revised) | arXiv endorsement; finish the benchmark paper; Emma Episodes 2–3 | Transfer den leader certification to Florida; talk with Salty Church | Patreon Crew sessions; decide Patreon or Skool; Ko-fi goal live | Port the VR contest version of the Experience Machine to app and browser |
 | Jan–Mar 2027 | First study; preprint | Outfitter quote; parent packet; den role-play warm-ups | First library sessions | Playtests with families |
 | Apr–Jun 2027 | Templeton letter of intent | First outfitter-run family weekend | Online season pilot | Early Access release on Meta |
 | Jul–Sep 2027 | Paper submission | Summer week (if the weekend succeeds) | 5-PC lab (your target) | Apple release |
 | Oct–Dec 2027 | Evaluation-service pilot? | Hand off to volunteer Guides | Paid online cohort | Second title or group license |
+
+**Operations, alongside:** Hub local test → hub.mihlab.org on Oracle → team mailboxes connected → partners and projects loaded; move DNS off IONOS when the contract allows. Spring classes begin Jan 11, so most of this waits until course prep is done.
 
 ## 12. Open decisions for Monty
 - [ ] Which line launches first? The COO decides.
@@ -172,6 +221,10 @@ This lands close to your $22,000 target, but only if every event actually happen
 - [ ] Does MIHLab sell the Quest trips, or does the church or outfitter (which affects seller-of-travel registration)?
 - [ ] What ages are the games and the Great Books program for?
 - [ ] Does research publish under MIHLab, Stetson, or both?
+- [ ] Do Stephen and Owen accept their roles and shares? (The first decision above waits on this.)
+- [ ] Patreon or Skool for the course, and is it aimed at learners or gamers?
+- [ ] Is the Patristic Bible App part of a program line, or a separate tool for church partners?
+- [ ] Add a second member or manager to the LLC, or stay sole member?
 
 ## Sources (vault and artifacts)
 - [[MIHLab Community Events Business Model—Questionnaire]] (your 2026 assumptions)
@@ -180,4 +233,5 @@ This lands close to your $22,000 target, but only if every event actually happen
 - [[MIHLab Great Books in Space Program Research and Planning Guide]] · [online](https://claude.ai/artifact/RM7y7KtqKMqrLWrdSVSgdh)
 - [MIHLab Research Arm report](https://claude.ai/artifact/LCRXK8zywLFT4MwyYaMSMM) · [[Logs]] (RealityCraft)
 - [[eduLARP Resource Drive]] · [[Multiday Adventure Curriculum Design]]
-- MIHL project: *MIHLab Campaign Package*, *Model Benchmark Handoff*
+- MIHL project: *MIHLab Campaign Package*, *Model Benchmark Handoff*, *MIHLab Hub Runbook*
+- Vault project notes in `Home/Projects` (status as of Dec 14, 2026)

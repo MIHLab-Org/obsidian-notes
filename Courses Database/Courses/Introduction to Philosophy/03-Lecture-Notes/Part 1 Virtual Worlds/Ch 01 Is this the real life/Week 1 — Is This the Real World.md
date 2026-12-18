@@ -40,15 +40,19 @@ Personal: false
     You do not need to be a gamer to succeed in this course. You need to be willing to think carefully about your experience.
     ## Required Texts
 	- Chalmers, David. *Reality+*. W.W. Norton and Company, 2022
-    # Recommended Texts
-	- Chalmers, David. *The Conscious Mind.* Oxford University Press, 1996. (Handout)
-	- Zhai, Philip. *Get Real: A Philosophical Adventure in Virtual Reality.* Rowman & Littlefield, 1998.
-	- Marcel, Gabriel. *Homo Viator.* — "On the Ontological Mystery" (essay, distributed as handout)
-	- Stump, Eleonore. *Wandering in Darkness.* Oxford University Press, 2010. (Chapters assigned, not entire book, Handout)
-	- Nussbaum, Martha. *Love's Knowledge.* Oxford University Press, 1990. (Selected chapters, Handout)
-	- De Cruz, Helen. *Wonderstruck.* Oxford University Press, 2024.
-    ## Course Format
-    This is an **asynchronous online course**. There are no scheduled meetings. All work is completed on your own schedule within the weekly deadlines. The three in-game experiments are exceptions — they have specific windows during which you must complete them and submit your reflection.
+    
+# Recommended Texts
+
+- Chalmers, David. *The Conscious Mind.* Oxford University Press, 1996. (Handout)
+- Zhai, Philip. *Get Real: A Philosophical Adventure in Virtual Reality.* Rowman & Littlefield, 1998.
+- Marcel, Gabriel. *Homo Viator.* — "On the Ontological Mystery" (essay, distributed as handout)
+- Stump, Eleonore. *Wandering in Darkness.* Oxford University Press, 2010. (Chapters assigned, not entire book, Handout)
+- Nussbaum, Martha. *Love's Knowledge.* Oxford University Press, 1990. (Selected chapters, Handout)
+- De Cruz, Helen. *Wonderstruck.* Oxford University Press, 2024.
+
+## Course Format
+
+This is an **asynchronous online course**. There are no scheduled meetings. All work is completed on your own schedule within the weekly deadlines. The three in-game experiments are exceptions — they have specific windows during which you must complete them and submit your reflection.
 
 # Is this the real life?
 

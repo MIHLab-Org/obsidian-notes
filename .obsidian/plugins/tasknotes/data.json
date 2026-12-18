@@ -511,6 +511,70 @@
     "timeRemaining": 1500,
     "nextSessionType": "work"
   },
-  "lastPomodoroDate": "2026-10-18",
-  "lastNotifiedReleaseVersion": "5.2.0"
+  "lastPomodoroDate": "2026-12-16",
+  "vaultTimeZone": "",
+  "dateDisplayFormat": "default",
+  "nlpEnterToSubmit": false,
+  "wrapTaskCardProperties": true,
+  "wrapInlineTaskProperties": false,
+  "hideMdbaseFolders": true,
+  "resetRecurringStatusAfterOccurrence": false,
+  "pomodoroHistory": [
+    {
+      "id": "1797425148358",
+      "startTime": "2026-12-16T07:45:48.358-05:00",
+      "endTime": "2026-12-16T08:10:48.358-05:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-16T07:45:48.358-05:00",
+          "endTime": "2026-12-16T08:10:48.358-05:00"
+        }
+      ]
+    },
+    {
+      "id": "1797426649754",
+      "startTime": "2026-12-16T08:10:49.754-05:00",
+      "endTime": "2026-12-16T08:15:49.754-05:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-16T08:10:49.754-05:00",
+          "endTime": "2026-12-16T08:15:49.754-05:00"
+        }
+      ]
+    },
+    {
+      "id": "1797427009837",
+      "startTime": "2026-12-16T08:16:49.837-05:00",
+      "endTime": "2026-12-16T08:41:49.837-05:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-16T08:16:49.837-05:00",
+          "endTime": "2026-12-16T08:41:49.837-05:00"
+        }
+      ]
+    },
+    {
+      "id": "1797428510922",
+      "startTime": "2026-12-16T08:41:50.922-05:00",
+      "endTime": "2026-12-16T08:46:50.922-05:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-16T08:41:50.922-05:00",
+          "endTime": "2026-12-16T08:46:50.922-05:00"
+        }
+      ]
+    }
+  ]
 }

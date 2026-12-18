@@ -102,6 +102,7 @@ Here is Patricia Churchland:
 
 ## Berkeley
 
+
 ## G.E. Moore
 
 > Prejudices and errors of sense do from all parts discover themselves to our view; and, endeavouring to correct these by reason, we are insensibly drawn into uncouth paradoxes, difficulties, and inconsistencies, which multiply and grow upon us as we advance in speculation, till at length, having wandered through many intricate mazes, we find ourselves just where we were, or, which is worse, sit clown in a forlorn Scepticism.
